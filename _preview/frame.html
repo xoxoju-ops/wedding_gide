@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>preview frame</title>
+<style>
+  html,body{margin:0;padding:0;background:#6b6b6b;font:12px/1.4 sans-serif;color:#fff}
+  #stage{margin:0 auto;background:#fff;overflow:hidden;position:relative}
+  iframe{display:block;border:0;background:#fff}
+  #label{position:fixed;left:8px;top:8px;background:#000a;padding:4px 8px;z-index:9}
+</style>
+</head>
+<body>
+<div id="label">-</div>
+<div id="stage"><iframe id="f" title="preview"></iframe></div>
+<script>
+  var q = new URLSearchParams(location.search);
+  var p = q.get('p') || '../index.html';
+  var w = parseInt(q.get('w') || '1280', 10);
+  var h = parseInt(q.get('h') || '900', 10);
+  var f = document.getElementById('f');
+  var s = document.getElementById('stage');
+  f.style.width = w + 'px'; f.style.height = h + 'px';
+  s.style.width = w + 'px'; s.style.height = h + 'px';
+  document.getElementById('label').textContent = w + 'px / ' + p;
+  f.src = p;
+</script>
+</body>
+</html>
