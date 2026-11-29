@@ -136,6 +136,7 @@ table{border-collapse:collapse;width:100%}
   font-size:clamp(21px,3.1vw,36px);
   line-height:1.72;
   letter-spacing:.06em;
+  word-break:auto-phrase;
   text-shadow:0 1px 26px rgba(0,0,0,.45),0 0 2px rgba(0,0,0,.18);
   max-width:20em;
 }
