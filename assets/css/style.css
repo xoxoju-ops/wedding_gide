@@ -408,17 +408,15 @@ table{border-collapse:collapse;width:100%}
 .article-body a{color:var(--ink);border-bottom:1px solid var(--gold-2)}
 
 .article-body h2{
-  position:relative;
-  margin:clamp(46px,6vw,68px) 0 22px;padding-top:22px;
+  margin:clamp(46px,6vw,68px) 0 22px;padding-top:18px;
   border-top:1px solid var(--line);
   font-family:var(--serif-jp);font-weight:400;font-size:clamp(19px,2.4vw,23px);
   line-height:1.8;letter-spacing:.05em;color:var(--ink);
 }
 .article-body h2::before{
   content:attr(data-num);
-  position:absolute;top:-10px;left:0;
-  background:#fff;padding-right:12px;
-  font-family:var(--serif-en);font-size:11px;letter-spacing:.24em;color:var(--gold);
+  display:block;margin-bottom:8px;
+  font-family:var(--serif-en);font-size:11px;letter-spacing:.26em;color:var(--gold);
 }
 .article-body h3{
   margin:32px 0 12px;padding-left:14px;border-left:1px solid var(--gold);
@@ -643,7 +641,7 @@ table{border-collapse:collapse;width:100%}
   .brand__sub{font-size:7.5px;letter-spacing:.24em;margin-top:4px;text-align:left;text-indent:0}
   .site-nav{
     width:100%;margin-top:10px;padding:10px 0 11px;gap:7px 16px;
-    flex-wrap:wrap;justify-content:flex-start;
+    flex-wrap:wrap;justify-content:space-between;
     border-top:1px solid var(--line-3);
   }
   .site-nav a{font-size:10.5px;padding:2px 0}
@@ -716,6 +714,7 @@ table{border-collapse:collapse;width:100%}
 
   /* stacked tables */
   .table-wrap table,.table-wrap tbody,.table-wrap tr,.table-wrap td{display:block;width:100%}
+  .table-wrap caption{display:block;width:100%}
   .table-wrap thead{display:none}
   .table-wrap table{border-top:1px solid var(--ink);border-bottom:0}
   .table-wrap tr{border-bottom:1px solid var(--line-2);padding:10px 0}
