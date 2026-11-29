@@ -23,6 +23,10 @@
   f.style.width = w + 'px'; f.style.height = h + 'px';
   s.style.width = w + 'px'; s.style.height = h + 'px';
   document.getElementById('label').textContent = w + 'px / ' + p;
+  f.addEventListener('load', function(){
+    var y = parseInt(q.get('y') || '0', 10);
+    if (y) window.scrollTo(0, y);
+  });
   f.src = p;
 </script>
 </body>
