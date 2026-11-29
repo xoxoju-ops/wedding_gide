@@ -116,10 +116,9 @@ table{border-collapse:collapse;width:100%}
 .slide::after{
   content:"";position:absolute;inset:0;
   background:
-    radial-gradient(58% 46% at 50% 76%,rgba(0,0,0,.34),rgba(0,0,0,0) 72%),
-    linear-gradient(180deg,rgba(0,0,0,.28) 0%,rgba(0,0,0,.20) 32%,rgba(0,0,0,.70) 100%);
+    linear-gradient(180deg,rgba(0,0,0,.26) 0%,rgba(0,0,0,.12) 26%,rgba(0,0,0,.44) 54%,rgba(0,0,0,.88) 100%);
 }
-.slide--pale::after{background:linear-gradient(180deg,rgba(0,0,0,.40) 0%,rgba(0,0,0,.32) 38%,rgba(0,0,0,.74) 100%)}
+.slide--pale::after{background:linear-gradient(180deg,rgba(0,0,0,.46) 0%,rgba(0,0,0,.34) 30%,rgba(0,0,0,.60) 56%,rgba(0,0,0,.90) 100%)}
 .slide__body{
   position:absolute;inset:0;z-index:2;
   display:flex;flex-direction:column;justify-content:flex-end;align-items:center;
@@ -649,7 +648,7 @@ table{border-collapse:collapse;width:100%}
   .site-nav a{font-size:10.5px;padding:2px 0}
 
   .slider{height:66svh;min-height:420px}
-  .slide--pale::after{background:linear-gradient(180deg,rgba(0,0,0,.40) 0%,rgba(0,0,0,.32) 38%,rgba(0,0,0,.74) 100%)}
+  .slide--pale::after{background:linear-gradient(180deg,rgba(0,0,0,.46) 0%,rgba(0,0,0,.34) 30%,rgba(0,0,0,.60) 56%,rgba(0,0,0,.90) 100%)}
 .slide__body{padding:0 20px 58px}
   .slide__eyebrow{font-size:9.5px;letter-spacing:.28em;margin-bottom:14px}
   .slide__title{font-size:clamp(19px,5.4vw,24px);line-height:1.8}
