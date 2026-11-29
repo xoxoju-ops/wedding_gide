@@ -26,6 +26,8 @@
   f.addEventListener('load', function(){
     var y = parseInt(q.get('y') || '0', 10);
     if (y) window.scrollTo(0, y);
+    var iy = parseInt(q.get('iy') || '0', 10);
+    if (iy) f.contentWindow.scrollTo(0, iy);
   });
   f.src = p;
 </script>
