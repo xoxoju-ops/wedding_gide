@@ -651,7 +651,9 @@ table{border-collapse:collapse;width:100%}
   .slide--pale::after{background:linear-gradient(180deg,rgba(0,0,0,.46) 0%,rgba(0,0,0,.34) 30%,rgba(0,0,0,.60) 56%,rgba(0,0,0,.90) 100%)}
 .slide__body{padding:0 20px 58px}
   .slide__eyebrow{font-size:9.5px;letter-spacing:.28em;margin-bottom:14px}
-  .slide__title{font-size:clamp(19px,5.4vw,24px);line-height:1.8}
+  .slide__title{font-size:18px;line-height:1.85}
+  .nw-br{display:none}
+  .site-nav a:last-child{display:none}
   .slide__sub{font-size:11px;line-height:1.85;margin-top:12px}
   .slide__read{margin-top:22px;padding:11px 26px;font-size:10px}
   .slider__nav{display:none}
