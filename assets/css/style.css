@@ -552,6 +552,9 @@ table{border-collapse:collapse;width:100%}
 .pick__links a:hover::after,.pick__links a:focus::after{transform:translate(2px,-2px)}
 .pick__note{margin-top:10px;padding-bottom:12px;font-size:10px;line-height:1.8;color:var(--muted)}
 .article-body .pick__links a{color:var(--ink-2);border-bottom:0}
+.article-body ul.pick__links{margin:2px 0 0;padding:0}
+.article-body ul.pick__links li{padding-left:0;margin-bottom:0}
+.article-body ul.pick__links li::before{content:none;display:none}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;
   padding:12px 24px;background:var(--ink);color:#fff;
