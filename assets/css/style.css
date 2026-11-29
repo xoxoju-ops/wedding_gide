@@ -599,7 +599,7 @@ table{border-collapse:collapse;width:100%}
 .page-body dd{margin:0;color:var(--ink-2)}
 .page-body .note{margin:26px 0}
 .page-body a{color:var(--ink);border-bottom:1px solid var(--gold-2)}
-.page-photo{margin:0 0 clamp(32px,4vw,48px)}
+.page-photo{max-width:880px;margin:0 auto clamp(32px,4vw,48px)}
 .page-photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
 
 /* 404 */
