@@ -3,3 +3,6 @@ _articles_backup/
 _*.py
 *.bak
 .DS_Store
+_src/
+_cand/
+_cand.json

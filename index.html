@@ -9,12 +9,13 @@
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 <meta property="og:type" content="website">
 <meta property="og:title" content="ふたりノート｜結婚準備の、ちょうどいい選択。">
 <meta property="og:description" content="式場見学の特典、前撮りの費用、ペーパーアイテムの外注。結婚準備で迷うポイントを、実際の金額と条件で比べるメディアです。">
 <meta property="og:site_name" content="ふたりノート">
+<meta property="og:image" content="https://xoxoju-ops.github.io/wedding_gide/assets/img/photos/hero-aisle-1600.jpg">
 </head>
 <body>
 
@@ -24,14 +25,14 @@
   <div class="wrap site-header__inner">
     <a class="brand" href="index.html">
       <span class="brand__mark">ふたりノート</span>
-      <span class="brand__sub">WEDDING PREPARATION</span>
+      <span class="brand__sub">WEDDING PREPARATION NOTE</span>
     </a>
     <nav class="site-nav" aria-label="メインメニュー">
-      <a href="#steps">準備の流れ</a>
       <a href="articles/bridal-fair.html">式場見学</a>
       <a href="articles/maedori-cost.html">前撮り</a>
       <a href="articles/paper-items.html">ペーパーアイテム</a>
       <a href="articles/petit-gift.html">ギフト</a>
+      <a href="#steps">準備の流れ</a>
       <a href="about.html">このサイトについて</a>
     </nav>
   </div>
@@ -39,26 +40,59 @@
 
 <main>
 
-  <section class="hero">
-    <div class="wrap">
-      <div class="hero__grid">
-        <div>
-          <p class="hero__kicker">A Note for the Two of You</p>
-          <h1>
-            <span class="line">結婚準備で、</span>
-            <span class="line">いちばん迷うところに、</span>
-            <span class="line accent">答えを。</span>
-          </h1>
-          <p class="hero__lead">
-            式場見学の特典は、どこから予約するかで数十万円変わります。前撮りの見積もりは、基本料金だけでは足りません。招待状や席次表は、式場に頼むか外注するかで単価が倍近く違います。<br>
-            ここでは、結婚準備で判断に迷うところだけを、実際の金額と条件、期限まで書いて比べています。
-          </p>
-        </div>
-        <figure class="hero__mark">
-          <img src="assets/img/sprig.svg" alt="" width="240" height="420">
-          <figcaption>広告より先に、数字と条件を。<br>編集部の記事づくりの指針です。</figcaption>
-        </figure>
+  <!-- HERO -->
+  <section class="slider" aria-label="特集" data-slider>
+    <div class="slide is-active">
+      <img src="assets/img/photos/hero-venue-1600.jpg" srcset="assets/img/photos/hero-venue-900.jpg 900w, assets/img/photos/hero-venue-1600.jpg 1600w" sizes="100vw" alt="シャンデリアの下で挙式する新郎新婦" fetchpriority="high">
+      <div class="slide__body">
+        <p class="slide__eyebrow">BRIDAL FAIR — 01</p>
+        <h1 class="slide__title">式場見学は「どこから予約するか」で、<br class="nw-br">得する額が変わる。</h1>
+        <p class="slide__sub">ゼクシィ・ハナユメ・マイナビウエディング。同じ条件で並べたら、受け取れる額に差がありました。</p>
+        <a class="slide__read" href="articles/bridal-fair.html">READ MORE <span>→</span></a>
       </div>
+    </div>
+    <div class="slide">
+      <img src="assets/img/photos/hero-bouquet-1600.jpg" srcset="assets/img/photos/hero-bouquet-900.jpg 900w, assets/img/photos/hero-bouquet-1600.jpg 1600w" sizes="100vw" alt="白とピンクのブーケを持つ花嫁" loading="lazy">
+      <div class="slide__body">
+        <p class="slide__eyebrow">PRE-WEDDING PHOTO — 02</p>
+        <p class="slide__title">前撮りの費用は、<br class="nw-br">どこで膨らむのか。</p>
+        <p class="slide__sub">全国平均は約20万円。けれど見積もりの2〜3倍になる例も珍しくありません。</p>
+        <a class="slide__read" href="articles/maedori-cost.html">READ MORE <span>→</span></a>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="assets/img/photos/hero-paper-1600.jpg" srcset="assets/img/photos/hero-paper-900.jpg 900w, assets/img/photos/hero-paper-1600.jpg 1600w" sizes="100vw" alt="花とリボンで飾られた招待状" loading="lazy">
+      <div class="slide__body">
+        <p class="slide__eyebrow">PAPER ITEMS — 03</p>
+        <p class="slide__title">招待状・席次表は、<br class="nw-br">式場と外注でいくら違う？</p>
+        <p class="slide__sub">60人分で試算。1部あたりの差が、人数分積み上がると数万円になります。</p>
+        <a class="slide__read" href="articles/paper-items.html">READ MORE <span>→</span></a>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="assets/img/photos/hero-table-1600.jpg" srcset="assets/img/photos/hero-table-900.jpg 900w, assets/img/photos/hero-table-1600.jpg 1600w" sizes="100vw" alt="花とキャンドルが飾られた披露宴のテーブル" loading="lazy">
+      <div class="slide__body">
+        <p class="slide__eyebrow">GIFT &amp; FAVORS — 04</p>
+        <p class="slide__title">プチギフトは、1個268円。<br class="nw-br">何を選ぶかで差がつく。</p>
+        <p class="slide__sub">相場と人気、持ち込みの可否、遠方ゲストへの宅配まで。</p>
+        <a class="slide__read" href="articles/petit-gift.html">READ MORE <span>→</span></a>
+      </div>
+    </div>
+
+    <button class="slider__nav slider__nav--prev" type="button" aria-label="前の特集">‹</button>
+    <button class="slider__nav slider__nav--next" type="button" aria-label="次の特集">›</button>
+    <div class="slider__dots" role="tablist" aria-label="特集を選ぶ"></div>
+  </section>
+
+  <!-- MANIFESTO -->
+  <section class="manifesto">
+    <div class="wrap">
+      <p class="manifesto__en">A NOTE FOR THE TWO OF YOU</p>
+      <h2 class="manifesto__title">結婚準備で、いちばん迷うところに、<br>答えを。</h2>
+      <p class="manifesto__text">
+        式場見学の特典は、どこから予約するかで数十万円変わります。前撮りの見積もりは、基本料金だけでは足りません。招待状や席次表は、式場に頼むか外注するかで単価が倍近く違います。<br>
+        ここでは、結婚準備で判断に迷うところだけを、実際の金額と条件、期限まで書いて比べています。
+      </p>
 
       <div class="principles">
         <div class="principles__item">
@@ -80,157 +114,188 @@
     </div>
   </section>
 
+  <!-- PICKUP -->
+  <section class="pickup" aria-label="特集">
+    <div class="wrap">
+      <div class="pickup__grid">
+        <a class="pickup__lead" href="articles/bridal-fair.html">
+          <img src="assets/img/photos/hero-aisle-1600.jpg" srcset="assets/img/photos/hero-aisle-900.jpg 900w, assets/img/photos/hero-aisle-1600.jpg 1600w" sizes="(max-width:980px) 100vw, 700px" alt="花で飾られた挙式会場のバージンロード" loading="lazy">
+          <span class="pickup__lead-body">
+            <span class="pickup__tag">PICK UP</span>
+            <span class="pickup__title">見学の順番、当日の動き方、もらえない条件。<br>式場選びで先に知りたい3つのこと。</span>
+            <span class="pickup__more">READ MORE →</span>
+          </span>
+        </a>
+        <div class="pickup__side">
+          <a class="pickup__item" href="articles/maedori-cost.html">
+            <img src="assets/img/photos/cat-photo-800.jpg" alt="ベールをまとった花嫁の横顔" loading="lazy">
+            <span class="pickup__item-body">
+              <span class="pickup__item-cat">PHOTO</span>
+              <span class="pickup__item-title">見積もりが膨らむ5つの項目と、申し込む前のチェックリスト</span>
+            </span>
+          </a>
+          <a class="pickup__item" href="articles/paper-items.html">
+            <img src="assets/img/photos/cat-paper-800.jpg" alt="ユーカリで囲まれた招待状" loading="lazy">
+            <span class="pickup__item-body">
+              <span class="pickup__item-cat">PAPER</span>
+              <span class="pickup__item-title">外注するなら、いつ頼むか。締め切りから逆算する</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLUMNS -->
+  <section class="section" id="columns">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-head__jp">新着コラム</p>
+        <h2 class="sec-head__en">WEDDING COLUMNS</h2>
+        <a class="sec-head__more" href="articles/wedding-timeline.html">ALL ARTICLES <span>→</span></a>
+      </div>
+
+      <div class="card-grid">
+        <a class="card" href="articles/bridal-fair.html">
+          <span class="card__media"><img src="assets/img/photos/ar-bridal-800.jpg" alt="山を望む屋外挙式のセッティング" loading="lazy"></span>
+          <span class="card__cat">式場選び<span>BRIDAL FAIR</span></span>
+          <span class="card__title">式場見学は「どこから予約するか」で得する額が変わる。ゼクシィ・ハナユメ・マイナビウエディングの特典を並べてみた</span>
+          <span class="card__excerpt">同じ式場を見学しても、予約経路で受け取れる電子マネーギフトは数万円違います。3サイトの内訳、もらえない条件、見学の順番まで。</span>
+          <span class="card__meta"><span>2026.11.29</span><span>読了 12分</span></span>
+        </a>
+
+        <a class="card" href="articles/maedori-cost.html">
+          <span class="card__media"><img src="assets/img/photos/ar-maedori-800.jpg" alt="ウェディングドレスのレースを留める手元" loading="lazy"></span>
+          <span class="card__cat">写真<span>PHOTO</span></span>
+          <span class="card__title">前撮りの費用は、どこで膨らむのか。相場の内訳と、後悔しないスタジオ選びのチェックリスト</span>
+          <span class="card__excerpt">全国平均は約20万円。けれど見積もりの2〜3倍になる例も珍しくありません。衣装・データ・アルバムのどこで差がつくのかを整理します。</span>
+          <span class="card__meta"><span>2026.11.29</span><span>読了 10分</span></span>
+        </a>
+
+        <a class="card" href="articles/paper-items.html">
+          <span class="card__media"><img src="assets/img/photos/ar-paper-800.jpg" alt="シルクの上に並べた招待状と席次表" loading="lazy"></span>
+          <span class="card__cat">ペーパーアイテム<span>PAPER</span></span>
+          <span class="card__title">招待状・席次表・プロフィールブックは、式場と外注でいくら違う？　60人分で試算してみた</span>
+          <span class="card__excerpt">1部あたり数百円の差が、人数分積み上がると数万円に。持ち込み料を足しても外注が得になる境界線を計算します。</span>
+          <span class="card__meta"><span>2026.11.29</span><span>読了 9分</span></span>
+        </a>
+
+        <a class="card" href="articles/petit-gift.html">
+          <span class="card__media"><img src="assets/img/photos/ar-gift-800.jpg" alt="トレイに並べた白いプチギフトの箱" loading="lazy"></span>
+          <span class="card__cat">ギフト<span>GIFT</span></span>
+          <span class="card__title">プチギフトの相場は1個268円。ゲストに喜ばれる選び方と、引出物を宅配にするときの判断基準</span>
+          <span class="card__excerpt">平均額、人気の品、持ち込み料、そして遠方ゲストの荷物を減らす宅配サービスの使い方。地味だけど差が出る部分です。</span>
+          <span class="card__meta"><span>2026.11.29</span><span>読了 8分</span></span>
+        </a>
+
+        <a class="card" href="articles/wedding-timeline.html">
+          <span class="card__media"><img src="assets/img/photos/ar-timeline-800.jpg" alt="夕暮れの芝生で寄り添う新郎新婦" loading="lazy"></span>
+          <span class="card__cat">段取り<span>PLANNING</span></span>
+          <span class="card__title">挙式1年前から当日までの準備スケジュール。節約していいところ、お金をかけるべきところ</span>
+          <span class="card__excerpt">削れるのは「紙もの・装花・プチギフト」。削ると後悔しやすいのは「料理・写真・ゲストの移動」。理由まで書きます。</span>
+          <span class="card__meta"><span>2026.11.29</span><span>読了 11分</span></span>
+        </a>
+
+        <div class="card card--text">
+          <span class="card__cat">読み方<span>GUIDE</span></span>
+          <span class="card__title">準備は、決める順番で<br>つまずき方が変わる。</span>
+          <span class="card__excerpt">式場が決まってから、前撮り・紙もの・ギフトの順に動きます。各段階で「いつまでに何を決めるか」を、ひとつの流れにまとめました。</span>
+          <p style="margin-top:18px"><a class="sec-head__more" href="#steps" style="position:static">準備の流れを見る <span>→</span></a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY -->
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-head__jp">カテゴリーから探す</p>
+        <h2 class="sec-head__en">CATEGORY</h2>
+      </div>
+
+      <div class="cat-grid">
+        <a class="cat-tile" href="articles/bridal-fair.html">
+          <img src="assets/img/photos/cat-venue-800.jpg" alt="夕暮れの屋外挙式会場" loading="lazy">
+          <span class="cat-tile__body">
+            <span class="cat-tile__en">VENUE</span>
+            <span class="cat-tile__name">式場選び</span>
+            <span class="cat-tile__desc">フェアの特典、見積もりの読み方、見学の順番。</span>
+          </span>
+        </a>
+        <a class="cat-tile" href="articles/maedori-cost.html">
+          <img src="assets/img/photos/cat-photo-800.jpg" alt="ベールをまとった花嫁" loading="lazy">
+          <span class="cat-tile__body">
+            <span class="cat-tile__en">PHOTO</span>
+            <span class="cat-tile__name">写真・前撮り</span>
+            <span class="cat-tile__desc">スタジオとロケーションの費用差、データ枚数、アルバム。</span>
+          </span>
+        </a>
+        <a class="cat-tile" href="articles/paper-items.html">
+          <img src="assets/img/photos/cat-paper-800.jpg" alt="ユーカリで囲まれた白いカード" loading="lazy">
+          <span class="cat-tile__body">
+            <span class="cat-tile__en">PAPER</span>
+            <span class="cat-tile__name">ペーパーアイテム</span>
+            <span class="cat-tile__desc">招待状・席次表・席札・プロフィールブックの単価比較。</span>
+          </span>
+        </a>
+        <a class="cat-tile" href="articles/petit-gift.html">
+          <img src="assets/img/photos/cat-gift-800.jpg" alt="リボンで包んだプチギフト" loading="lazy">
+          <span class="cat-tile__body">
+            <span class="cat-tile__en">GIFT</span>
+            <span class="cat-tile__name">引出物・プチギフト</span>
+            <span class="cat-tile__desc">相場、品選び、持ち込み料、宅配サービスの使い方。</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
   <section class="section" id="steps">
     <div class="wrap">
-      <div class="section__head">
-        <h2 class="section__title">準備の流れから、読む</h2>
-        <span class="section__en">Schedule</span>
+      <div class="sec-head">
+        <p class="sec-head__jp">準備の流れから、読む</p>
+        <h2 class="sec-head__en">SCHEDULE</h2>
       </div>
-      <ol class="steps">
-        <li>
-          <a href="articles/bridal-fair.html">
+
+      <div class="schedule__grid">
+        <figure class="schedule__figure">
+          <img src="assets/img/photos/hero-venue-900.jpg" alt="挙式当日の会場" loading="lazy">
+          <figcaption>挙式まで、標準で10か月〜1年。決める順番を入れ替えると、待ち時間も費用も変わります。</figcaption>
+        </figure>
+        <ol class="steps">
+          <li><a href="articles/bridal-fair.html">
             <span class="steps__num">01</span>
             <span class="steps__when">12〜6か月前</span>
-            <span class="steps__name">式場を決める</span>
-            <span class="steps__desc">見学の順番と、予約経路で特典が変わる話。</span>
-          </a>
-        </li>
-        <li>
-          <a href="articles/maedori-cost.html">
+            <span><span class="steps__name">式場を決める</span><span class="steps__desc">見学の順番と、予約経路で特典が変わる話。</span></span>
+          </a></li>
+          <li><a href="articles/maedori-cost.html">
             <span class="steps__num">02</span>
             <span class="steps__when">6〜3か月前</span>
-            <span class="steps__name">前撮りを決める</span>
-            <span class="steps__desc">相場と、見積もりが膨らむ項目。</span>
-          </a>
-        </li>
-        <li>
-          <a href="articles/paper-items.html">
+            <span><span class="steps__name">前撮りを決める</span><span class="steps__desc">相場と、見積もりが膨らむ項目。</span></span>
+          </a></li>
+          <li><a href="articles/paper-items.html">
             <span class="steps__num">03</span>
             <span class="steps__when">5〜2か月前</span>
-            <span class="steps__name">紙ものを決める</span>
-            <span class="steps__desc">式場か外注か。単価と持ち込み料。</span>
-          </a>
-        </li>
-        <li>
-          <a href="articles/petit-gift.html">
+            <span><span class="steps__name">紙ものを決める</span><span class="steps__desc">式場か外注か。単価と持ち込み料。</span></span>
+          </a></li>
+          <li><a href="articles/petit-gift.html">
             <span class="steps__num">04</span>
             <span class="steps__when">3〜1か月前</span>
-            <span class="steps__name">ギフトを決める</span>
-            <span class="steps__desc">プチギフトと引出物、宅配の使いどころ。</span>
-          </a>
-        </li>
-        <li>
-          <a href="articles/wedding-timeline.html">
+            <span><span class="steps__name">ギフトを決める</span><span class="steps__desc">プチギフトと引出物、宅配の使いどころ。</span></span>
+          </a></li>
+          <li><a href="articles/wedding-timeline.html">
             <span class="steps__num">05</span>
             <span class="steps__when">通年</span>
-            <span class="steps__name">全体の段取り</span>
-            <span class="steps__desc">削る場所と、削らない場所の見極め。</span>
-          </a>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div class="section__head">
-        <h2 class="section__title">読みもの</h2>
-        <span class="section__en">Articles</span>
-      </div>
-      <ul class="post-list">
-        <li>
-          <a href="articles/bridal-fair.html">
-            <span class="post__cat">式場選び<span>BRIDAL FAIR</span></span>
-            <span>
-              <span class="post__title">式場見学は「どこから予約するか」で得する額が変わる。<span class="nw">ゼクシィ</span>・<span class="nw">ハナユメ</span>・<span class="nw">マイナビウエディング</span>の特典を並べてみた</span>
-              <span class="post__excerpt">同じ式場を見学しても、予約経路で受け取れる電子マネーギフトは数万円違います。3サイトの内訳、もらえない条件、見学の順番まで。</span>
-            </span>
-            <span class="post__meta">2026.11.29<br>読了 12分<span class="arrow">→</span></span>
-          </a>
-        </li>
-        <li>
-          <a href="articles/maedori-cost.html">
-            <span class="post__cat">写真<span>PHOTO</span></span>
-            <span>
-              <span class="post__title">前撮りの費用は、どこで膨らむのか。相場の内訳と、後悔しないスタジオ選びのチェックリスト</span>
-              <span class="post__excerpt">全国平均は約20万円。けれど見積もりの2〜3倍になる例も珍しくありません。衣装・データ・アルバムのどこで差がつくのかを整理します。</span>
-            </span>
-            <span class="post__meta">2026.11.29<br>読了 10分<span class="arrow">→</span></span>
-          </a>
-        </li>
-        <li>
-          <a href="articles/paper-items.html">
-            <span class="post__cat">ペーパーアイテム<span>PAPER</span></span>
-            <span>
-              <span class="post__title">招待状・席次表・プロフィールブックは、式場と外注でいくら違う？　60人分で試算してみた</span>
-              <span class="post__excerpt">1部あたり数百円の差が、人数分積み上がると数万円に。持ち込み料を足しても外注が得になる境界線を計算します。</span>
-            </span>
-            <span class="post__meta">2026.11.29<br>読了 9分<span class="arrow">→</span></span>
-          </a>
-        </li>
-        <li>
-          <a href="articles/petit-gift.html">
-            <span class="post__cat">ギフト<span>GIFT</span></span>
-            <span>
-              <span class="post__title">プチギフトの相場は1個268円。ゲストに喜ばれる選び方と、引出物を宅配にするときの判断基準</span>
-              <span class="post__excerpt">平均額、人気の品、持ち込み料、そして遠方ゲストの荷物を減らす宅配サービスの使い方。地味だけど差が出る部分です。</span>
-            </span>
-            <span class="post__meta">2026.11.29<br>読了 8分<span class="arrow">→</span></span>
-          </a>
-        </li>
-        <li>
-          <a href="articles/wedding-timeline.html">
-            <span class="post__cat">段取り<span>PLANNING</span></span>
-            <span>
-              <span class="post__title">挙式1年前から当日までの準備スケジュール。節約していいところ、お金をかけるべきところ</span>
-              <span class="post__excerpt">削れるのは「紙もの・装花・プチギフト」。削ると後悔しやすいのは「料理・写真・ゲストの移動」。理由まで書きます。</span>
-            </span>
-            <span class="post__meta">2026.11.29<br>読了 11分<span class="arrow">→</span></span>
-          </a>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div class="section__head">
-        <h2 class="section__title">カテゴリー</h2>
-        <span class="section__en">Categories</span>
-      </div>
-      <div class="cats">
-        <div class="cat">
-          <span class="cat__icon"><svg viewBox="0 0 200 140" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6"><circle cx="78" cy="78" r="34"/><circle cx="118" cy="78" r="34"/><path d="M99 40l-7-12 7-8 7 8-7 12Z"/></g></svg></span>
-          <div>
-            <h3 class="cat__name"><a href="articles/bridal-fair.html">式場選び</a></h3>
-            <p class="cat__desc">ブライダルフェアの特典、見積もりの読み方、見学の順番。契約前に知っておきたい条件の話。</p>
-          </div>
-        </div>
-        <div class="cat">
-          <span class="cat__icon"><svg viewBox="0 0 200 200" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M52 60h96v86H52z"/><circle cx="100" cy="103" r="26"/><path d="M100 77v52M74 103h52"/></g></svg></span>
-          <div>
-            <h3 class="cat__name"><a href="articles/maedori-cost.html">写真・前撮り</a></h3>
-            <p class="cat__desc">スタジオとロケーションの費用差、データ枚数、アルバム。撮る前に確認しておく項目。</p>
-          </div>
-        </div>
-        <div class="cat">
-          <span class="cat__icon"><svg viewBox="0 0 220 170" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="42" y="46" width="136" height="86"/><path d="M42 46l68 50 68-50"/><path d="M42 132l50-40M178 132l-50-40"/></g></svg></span>
-          <div>
-            <h3 class="cat__name"><a href="articles/paper-items.html">ペーパーアイテム</a></h3>
-            <p class="cat__desc">招待状・席次表・席札・プロフィールブック。単価の比較と、外注するときの締め切り。</p>
-          </div>
-        </div>
-        <div class="cat">
-          <span class="cat__icon"><svg viewBox="0 0 200 200" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M52 176h96"/><path d="M64 150h72v26H64z"/><path d="M74 104h52v46H74z"/><path d="M100 92v-12"/><circle cx="93" cy="72" r="6"/><circle cx="107" cy="72" r="6"/></g></svg></span>
-          <div>
-            <h3 class="cat__name"><a href="articles/petit-gift.html">引出物・プチギフト</a></h3>
-            <p class="cat__desc">相場、品選び、持ち込み料、宅配サービスの使い方。ゲストの手元に残るものだから。</p>
-          </div>
-        </div>
+            <span><span class="steps__name">全体の段取り</span><span class="steps__desc">削る場所と、削らない場所の見極め。</span></span>
+          </a></li>
+        </ol>
       </div>
     </div>
   </section>
 
+  <!-- ABOUT -->
   <section class="about-strip">
     <div class="wrap about-strip__grid">
       <h2>このサイト<br>について</h2>
@@ -274,6 +339,43 @@
     </div>
   </div>
 </footer>
+
+<script>
+(function(){
+  var root = document.querySelector('[data-slider]');
+  if(!root) return;
+  var slides = Array.prototype.slice.call(root.querySelectorAll('.slide'));
+  var dots = root.querySelector('.slider__dots');
+  var cur = 0, timer = null, reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  slides.forEach(function(_, i){
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('role', 'tab');
+    b.setAttribute('aria-label', '特集 ' + (i + 1));
+    if (i === 0) b.className = 'is-active';
+    b.addEventListener('click', function(){ go(i); rest(); });
+    dots.appendChild(b);
+  });
+
+  function go(n){
+    cur = (n + slides.length) % slides.length;
+    slides.forEach(function(s, i){ s.classList.toggle('is-active', i === cur); });
+    Array.prototype.forEach.call(dots.children, function(d, i){ d.classList.toggle('is-active', i === cur); });
+  }
+  function next(){ go(cur + 1); }
+  function rest(){
+    if (reduce) return;
+    clearInterval(timer);
+    timer = setInterval(next, 6500);
+  }
+  root.querySelector('.slider__nav--prev').addEventListener('click', function(){ go(cur - 1); rest(); });
+  root.querySelector('.slider__nav--next').addEventListener('click', function(){ next(); rest(); });
+  root.addEventListener('mouseenter', function(){ clearInterval(timer); });
+  root.addEventListener('mouseleave', rest);
+  rest();
+})();
+</script>
 
 </body>
 </html>
