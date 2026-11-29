@@ -525,6 +525,17 @@ table{border-collapse:collapse;width:100%}
 .rec__links a:hover,.rec__links a:focus{color:var(--gold);border-color:var(--gold)}
 .rec__note{margin-top:14px;font-size:10px;line-height:1.9;color:var(--muted)}
 
+/* ad banner (A8.net image creative: never wider than the column) */
+.ad-banner{max-width:760px;margin:clamp(34px,4.4vw,48px) auto;text-align:center}
+.ad-banner__label{
+  display:block;font-family:var(--serif-en);font-size:9.5px;letter-spacing:.3em;
+  color:var(--muted);text-indent:.3em;margin-bottom:10px;line-height:1.6;
+}
+.ad-banner__inner{line-height:0}
+.ad-banner__inner a{display:inline-block;max-width:100%}
+.ad-banner img{max-width:100%;height:auto;border-radius:4px}
+.ad-banner img[width="1"]{border-radius:0}
+
 /* pick up (PR link strip: quiet, thumb-friendly) */
 .pick{
   margin:0 0 clamp(32px,4vw,44px);
