@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 420" fill="none" role="img" aria-label="枝葉の線画">
+  <g stroke="#7d8c76" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M118 400C112 330 120 268 134 210c12-51 16-104 12-158"/>
+    <path d="M138 246C112 238 94 216 96 190c26 4 42 28 42 56Z"/>
+    <path d="M136 250c24-12 36-34 34-58-24 8-36 32-34 58Z"/>
+    <path d="M142 196c-26-8-44-30-42-58 26 6 44 30 42 58Z"/>
+    <path d="M140 200c26-10 40-32 38-56-24 8-38 30-38 56Z"/>
+    <path d="M147 150c-22-10-34-30-32-52 22 8 34 28 32 52Z"/>
+    <path d="M146 154c22-10 34-28 32-50-20 8-32 28-32 50Z"/>
+    <path d="M150 104c-16-10-24-26-22-44 18 8 24 26 22 44Z"/>
+    <path d="M150 106c18-8 26-24 24-42-18 8-26 24-24 42Z"/>
+    <path d="M128 300c-20-4-32-18-32-36 20 2 32 16 32 36Z"/>
+    <path d="M130 336c18-6 28-20 27-36-18 4-28 18-27 36Z"/>
+  </g>
+  <g stroke="#c3b39a" stroke-width="1" stroke-linecap="round">
+    <circle cx="152" cy="44" r="5.5"/>
+    <path d="M152 50v7"/>
+    <circle cx="162" cy="28" r="3.4"/>
+    <circle cx="140" cy="26" r="2.6"/>
+  </g>
+</svg>

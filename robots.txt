@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xoxoju-ops.github.io/wedding_gide/sitemap.xml

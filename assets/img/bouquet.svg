@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" role="img" aria-label="ブーケの線画">
+  <g stroke="#7d8c76" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 178C96 144 86 112 72 88"/>
+    <path d="M100 178c0-40 0-72 0-110"/>
+    <path d="M100 178c4-36 14-64 32-92"/>
+    <path d="M100 152c-16-2-26-12-26-28 16 4 24 14 26 28Z"/>
+    <path d="M100 134c14-4 22-14 21-28-14 4-21 14-21 28Z"/>
+    <path d="M90 176h20"/>
+    <path d="M96 176c-6 6-14 8-20 8 4-8 12-12 20-8Z"/>
+    <path d="M104 176c6 6 14 8 20 8-4-8-12-12-20-8Z"/>
+  </g>
+  <g stroke="#8d9d86" stroke-width="1.1">
+    <circle cx="70" cy="68.5" r="6.4"/><circle cx="79" cy="74.5" r="6.4"/><circle cx="75.6" cy="85" r="6.4"/><circle cx="64.4" cy="85" r="6.4"/><circle cx="61" cy="74.5" r="6.4"/>
+    <circle cx="100" cy="48.5" r="6.4"/><circle cx="109" cy="54.5" r="6.4"/><circle cx="105.6" cy="65" r="6.4"/><circle cx="94.4" cy="65" r="6.4"/><circle cx="91" cy="54.5" r="6.4"/>
+    <circle cx="134" cy="70.5" r="6.4"/><circle cx="143" cy="76.5" r="6.4"/><circle cx="139.6" cy="87" r="6.4"/><circle cx="128.4" cy="87" r="6.4"/><circle cx="125" cy="76.5" r="6.4"/>
+  </g>
+  <g fill="#c3b39a">
+    <circle cx="70" cy="78" r="3.2"/><circle cx="100" cy="58" r="3.2"/><circle cx="134" cy="80" r="3.2"/>
+  </g>
+</svg>

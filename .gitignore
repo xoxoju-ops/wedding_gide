@@ -1,0 +1,5 @@
+_shots/
+_articles_backup/
+_*.py
+*.bak
+.DS_Store

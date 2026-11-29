@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ふたりノート">
+  <rect width="64" height="64" fill="#fcfaf6"/>
+  <g fill="none" stroke="#4a5947" stroke-width="2">
+    <circle cx="26" cy="34" r="11"/>
+    <circle cx="38" cy="34" r="11"/>
+  </g>
+  <path d="M32 18l-3-6 3-3 3 3-3 6Z" fill="none" stroke="#b3966a" stroke-width="1.6"/>
+</svg>
