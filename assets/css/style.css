@@ -395,6 +395,7 @@ table{border-collapse:collapse;width:100%}
 /* body */
 .article-body{max-width:760px;margin-inline:auto}
 .article-body > p{font-size:15px;line-height:2.1;color:var(--ink-2);margin:0 0 26px}
+.article-body .article-section > p{font-size:15px;line-height:2.1;color:var(--ink-2);margin:0 0 26px}
 .article-body strong{font-weight:500;color:var(--ink)}
 .article-body a{color:var(--ink);border-bottom:1px solid var(--gold-2)}
 
