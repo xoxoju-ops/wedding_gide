@@ -929,3 +929,39 @@ table{border-collapse:collapse;width:100%}
   .faq__q{font-size:14px;line-height:1.9;gap:10px}
   .faq__a{font-size:12.6px;line-height:2;gap:10px}
 }
+
+/* ==========================================================================
+   読みやすさ改善（2026-12-08 全記事共通）
+   ========================================================================== */
+.article-head__lead{color:#3a372f}
+.article-body > p,.article-body .article-section > p{color:#29261f}
+.article-body li{color:#29261f}
+.article-body h2{color:#16130d;scroll-margin-top:100px}
+.article-body h2::before{color:#e0245e;font-weight:700}
+.article-body h3{color:#c2185b;border-left:4px solid #e0245e;background:#fff0f5;padding:6px 12px}
+.article-body strong{color:#16130d;font-weight:700;background:linear-gradient(transparent 58%,#ffe45e 58%)}
+.article-body a{color:#c2185b;border-bottom:2px solid #ff8fab;font-weight:500}
+.table-wrap thead th{background:#e0245e;color:#fff;font-weight:700}
+.summary{background:#fff0f5;border:2px solid #e0245e}
+.summary__title{color:#c2185b}
+.summary__list li{color:#29261f}
+.toc{background:#fff8db}
+.toc__title{color:#c2185b}
+.toc li{color:#29261f}
+.toc a{color:inherit;text-decoration:none}
+.toc a:hover{color:#c2185b}
+.pick{border:2px solid #e0245e}
+.pick__label{color:#e0245e;font-weight:700}
+.pick__lead{color:#29261f}
+.ad-banner__label{display:block;font-size:10px;letter-spacing:.14em;color:#a89f8d;text-align:right;margin:0 0 4px}
+.article-meta__pr{color:#a89f8d}
+.pick__pr{color:#a89f8d}
+@media (max-width:720px){
+.article-head h1{font-size:21px;line-height:1.7}
+.article-body > p{font-size:15px;line-height:2.05}
+.article-body li{font-size:14px;line-height:1.95}
+.table-wrap td{flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:8px 12px}
+.table-wrap td::before{margin-bottom:2px}
+.summary__list li{font-size:13.5px;line-height:1.95}
+.ad-banner img{max-width:100%;height:auto}
+}
