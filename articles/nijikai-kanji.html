@@ -12,22 +12,24 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
 <style>
-/* 幹事記事のみ：文字色のコントラストを上げて読みやすくする上書き */
+/* 幹事記事のみ：パッと目を引く色使いに変更 */
 .article-head__lead{color:#3a372f}
 .article-body > p,.article-body .article-section > p{color:#29261f}
 .article-body li{color:#29261f}
 .article-body h2{color:#16130d}
-.article-body h2::before{color:#8f6b2d}
-.article-body h3{color:#7d5f27;border-left:3px solid #c4ab84;padding-left:12px}
-.article-body strong{color:#16130d;font-weight:600;background:linear-gradient(transparent 64%,#f6e7c8 64%)}
-.article-body a{color:#8a6420;border-bottom:1px solid #c4ab84}
-.table-wrap thead th{background:#efe7d3;color:#16130d;font-weight:500}
-.summary{background:#fbf7ec}
-.summary__title{color:#16130d}
+.article-body h2::before{color:#e0245e;font-weight:700}
+.article-body h3{color:#c2185b;border-left:4px solid #e0245e;background:#fff0f5;padding:6px 12px}
+.article-body strong{color:#16130d;font-weight:700;background:linear-gradient(transparent 58%,#ffe45e 58%)}
+.article-body a{color:#c2185b;border-bottom:2px solid #ff8fab;font-weight:500}
+.table-wrap thead th{background:#e0245e;color:#fff;font-weight:700}
+.summary{background:#fff0f5;border:2px solid #e0245e}
+.summary__title{color:#c2185b}
 .summary__list li{color:#29261f}
-.toc{background:#faf6ec}
-.toc__title{color:#8f6b2d}
+.toc{background:#fff8db}
+.toc__title{color:#c2185b}
 .toc li{color:#29261f}
+.pick{border:2px solid #e0245e}
+.pick__label{color:#e0245e;font-weight:700}
 .pick__lead{color:#29261f}
 @media (max-width:720px){
 .article-head h1{font-size:21px;line-height:1.7}
