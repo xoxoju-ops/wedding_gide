@@ -67,26 +67,134 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/invitation.html</loc>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/guest-dress.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/relatives-attire.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/wedding-timeline.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/photo-wedding-cost.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/shashin.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/food-cost.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/bridesmaid-dress.html</loc>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/honeymoon-cost.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/friend-photographer.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/photo-data-delivery.html</loc>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/movie-photo-count.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/album-cost.html</loc>
     <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/nijikai-osaka.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/nijikai-umeda.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/nijikai-tokyo.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/nijikai-yokohama.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/nijikai-nagoya.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/nijikai-fukuoka.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/nijikai-kobe.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/nijikai-kyoto.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/nijikai-sapporo.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/nijikai-sendai.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/nijikai-game-cost.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/nijikai-game-dairi.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xoxoju-ops.github.io/wedding_gide/articles/photo-data-delivery.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -98,14 +206,14 @@
   </url>
   <url>
     <loc>https://xoxoju-ops.github.io/wedding_gide/about.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
   <url>
     <loc>https://xoxoju-ops.github.io/wedding_gide/privacy.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>
