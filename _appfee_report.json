@@ -1,0 +1,250 @@
+{
+ "articles_application-fee-refund": {
+  "pc-chromium": {
+   "fail": "BrowserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /workspace/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headles"
+  },
+  "pc-webkit": {
+   "scrollW": 1280,
+   "clientW": 1280,
+   "imgs": 6,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 8,
+   "ads": 1,
+   "tables": [
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    }
+   ],
+   "title": "結婚式 申込金は返ってくる？返金されるケース・されないケースと、契約前に確認する7項目｜結婚式にかかるお金まとめ",
+   "h1": "結婚式の申込金は、返ってくるのか。戻らない10万円と、戻せた事例",
+   "h2": 10,
+   "faq": 8,
+   "errors": [
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  },
+  "m390-webkit": {
+   "scrollW": 390,
+   "clientW": 390,
+   "imgs": 6,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 8,
+   "ads": 1,
+   "tables": [
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    }
+   ],
+   "title": "結婚式 申込金は返ってくる？返金されるケース・されないケースと、契約前に確認する7項目｜結婚式にかかるお金まとめ",
+   "h1": "結婚式の申込金は、返ってくるのか。戻らない10万円と、戻せた事例",
+   "h2": 10,
+   "faq": 8,
+   "errors": [
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  },
+  "m360-webkit": {
+   "scrollW": 360,
+   "clientW": 360,
+   "imgs": 6,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 8,
+   "ads": 1,
+   "tables": [
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    }
+   ],
+   "title": "結婚式 申込金は返ってくる？返金されるケース・されないケースと、契約前に確認する7項目｜結婚式にかかるお金まとめ",
+   "h1": "結婚式の申込金は、返ってくるのか。戻らない10万円と、戻せた事例",
+   "h2": 10,
+   "faq": 8,
+   "scroll_shots": "failed Page.wait_for_timeout: Page crashed",
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  },
+  "m320-webkit": {
+   "scrollW": 320,
+   "clientW": 320,
+   "imgs": 6,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 8,
+   "ads": 1,
+   "tables": [
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    }
+   ],
+   "title": "結婚式 申込金は返ってくる？返金されるケース・されないケースと、契約前に確認する7項目｜結婚式にかかるお金まとめ",
+   "h1": "結婚式の申込金は、返ってくるのか。戻らない10万円と、戻せた事例",
+   "h2": 10,
+   "faq": 8,
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  }
+ }
+}

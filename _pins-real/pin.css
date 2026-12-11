@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@400;500&family=Noto+Serif+JP:wght@400;500;600&display=block');
+
+:root{
+  --paper:#FBF9F4;
+  --ink:#1F1B17;
+  --ink-2:#4A4239;
+  --muted:#8A7F70;
+  --gold:#A8874F;
+  --line:rgba(31,27,23,.14);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#ddd;font-family:'Noto Serif JP',serif;-webkit-font-smoothing:antialiased}
+.pin{position:relative;width:1000px;height:1500px;overflow:hidden;background:var(--paper);color:var(--ink)}
+
+.photo{position:absolute;top:0;left:0;width:1000px;height:840px;overflow:hidden;background:#cfc7bb}
+.photo img{width:100%;height:100%;object-fit:cover;filter:saturate(.96) contrast(1.02)}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,12,.08) 0%,rgba(20,16,12,0) 40%,rgba(20,16,12,.22) 100%)}
+.tag{position:absolute;left:44px;top:44px;z-index:3;background:rgba(251,249,244,.93);color:var(--ink-2);
+  font-family:'Noto Sans JP',sans-serif;font-size:18px;letter-spacing:.18em;padding:10px 18px}
+
+.panel{position:absolute;left:0;right:0;bottom:0;height:700px;background:var(--paper);z-index:4;
+  padding:56px 68px 42px;display:flex;flex-direction:column}
+.panel::before{content:"";position:absolute;left:68px;right:68px;top:0;height:1px;background:var(--gold);opacity:.45}
+
+.eyebrow{display:flex;align-items:baseline;gap:16px;color:var(--gold);
+  font-family:'Cormorant Garamond',serif;font-size:20px;letter-spacing:.32em;text-transform:uppercase}
+.eyebrow span{font-family:'Noto Sans JP',sans-serif;font-size:15px;letter-spacing:.2em;color:var(--muted)}
+
+.lead{margin-top:30px;font-size:33px;line-height:1.7;letter-spacing:.03em;color:var(--ink-2);font-weight:400}
+.big{margin-top:10px;font-size:96px;line-height:1.14;letter-spacing:.01em;font-weight:600;color:var(--ink);white-space:nowrap}
+.big em{font-style:normal;font-family:'Noto Serif JP',serif;font-weight:600;color:var(--gold)}
+.big small{font-size:38px;font-weight:500;letter-spacing:.04em;margin-left:4px}
+.big--s{font-size:60px}
+.big--s em{font-size:64px}
+.big--m{font-size:74px}
+.big--m em{font-size:78px}
+.rule{margin:28px 0 22px;width:64px;height:1px;background:var(--ink);opacity:.55}
+.sub{font-size:22px;line-height:1.92;letter-spacing:.03em;color:var(--ink-2);max-width:830px}
+.sub b{font-weight:600;color:var(--ink)}
+
+.duo{display:flex;gap:34px;margin-top:26px}
+.duo div{flex:1;border-left:1px solid var(--line);padding-left:20px}
+.duo b{display:block;font-family:'Noto Serif JP',serif;font-size:38px;font-weight:600;color:var(--ink);line-height:1.1}
+.duo span{display:block;margin-top:8px;font-size:16px;letter-spacing:.06em;color:var(--muted);font-family:'Noto Sans JP',sans-serif}
+
+.foot{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;
+  border-top:1px solid var(--line);padding-top:20px}
+.foot .name{font-size:21px;letter-spacing:.1em;color:var(--ink)}
+.foot .en{font-family:'Cormorant Garamond',serif;font-size:15px;letter-spacing:.3em;color:var(--muted)}
+.foot .read{font-family:'Noto Sans JP',sans-serif;font-size:16px;letter-spacing:.16em;color:var(--gold)}
+
+.quote{margin-top:22px;padding-left:20px;border-left:2px solid var(--gold);font-size:19px;line-height:1.8;color:var(--muted);font-family:'Noto Sans JP',sans-serif}

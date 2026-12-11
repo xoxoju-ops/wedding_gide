@@ -1,0 +1,323 @@
+[
+ {
+  "page": "album-cost",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "6I1XE",
+   "HV7V6"
+  ],
+  "adsCount": 2
+ },
+ {
+  "page": "bridal-fair",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "6I1XE"
+  ],
+  "adsCount": 1
+ },
+ {
+  "page": "friend-photographer",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "HV7V6"
+  ],
+  "adsCount": 1
+ },
+ {
+  "page": "maedori-cost",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "HV7V6",
+   "6I1XE"
+  ],
+  "adsCount": 2
+ },
+ {
+  "page": "movie-photo-count",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "HV7V6",
+   "6I1XE"
+  ],
+  "adsCount": 2
+ },
+ {
+  "page": "nijikai-fukuoka",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "BX3J6",
+   "6I1XE"
+  ],
+  "adsCount": 2
+ },
+ {
+  "page": "nijikai-game-cost",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "BX3J6"
+  ],
+  "adsCount": 1
+ },
+ {
+  "page": "nijikai-game-dairi",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "BX3J6"
+  ],
+  "adsCount": 1
+ },
+ {
+  "page": "nijikai-kanji",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "BX3J6"
+  ],
+  "adsCount": 1
+ },
+ {
+  "page": "nijikai-kobe",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "BX3J6",
+   "6I1XE"
+  ],
+  "adsCount": 2
+ },
+ {
+  "page": "nijikai-kyoto",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "BX3J6",
+   "6I1XE"
+  ],
+  "adsCount": 2
+ },
+ {
+  "page": "nijikai-nagoya",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "BX3J6",
+   "6I1XE"
+  ],
+  "adsCount": 2
+ },
+ {
+  "page": "nijikai-osaka",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "BX3J6",
+   "6I1XE"
+  ],
+  "adsCount": 2
+ },
+ {
+  "page": "nijikai-sapporo",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "BX3J6",
+   "6I1XE"
+  ],
+  "adsCount": 2
+ },
+ {
+  "page": "nijikai-sendai",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "BX3J6",
+   "6I1XE"
+  ],
+  "adsCount": 2
+ },
+ {
+  "page": "nijikai-tokyo",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "BX3J6",
+   "6I1XE"
+  ],
+  "adsCount": 2
+ },
+ {
+  "page": "nijikai-umeda",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "6I1XE",
+   "BX3J6"
+  ],
+  "adsCount": 2
+ },
+ {
+  "page": "nijikai-yokohama",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 1,
+  "bad": [
+   {
+    "tag": "STRONG",
+    "cls": "",
+    "left": 30,
+    "right": 394,
+    "text": "CHUTNEY Asian Ethnic Kitchen（横"
+   }
+  ],
+  "ads": [
+   "BX3J6",
+   "6I1XE"
+  ],
+  "adsCount": 2
+ },
+ {
+  "page": "photo-data-delivery",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "HV7V6"
+  ],
+  "adsCount": 1
+ },
+ {
+  "page": "photo-wedding-cost",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "HV7V6"
+  ],
+  "adsCount": 1
+ },
+ {
+  "page": "second-party",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "BX3J6",
+   "6I1XE"
+  ],
+  "adsCount": 2
+ },
+ {
+  "page": "wedding-cost",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "6I1XE"
+  ],
+  "adsCount": 1
+ },
+ {
+  "page": "wedding-movie",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "6I1XE",
+   "HV7V6"
+  ],
+  "adsCount": 2
+ },
+ {
+  "page": "wedding-timeline",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [
+   "6I1XE"
+  ],
+  "adsCount": 1
+ },
+ {
+  "page": "oshi/awich",
+  "status": 200,
+  "vw": 390,
+  "scrollW": 390,
+  "badCount": 0,
+  "bad": [],
+  "ads": [],
+  "adsCount": 0
+ }
+]

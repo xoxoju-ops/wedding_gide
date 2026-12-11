@@ -1,0 +1,379 @@
+{
+ "articles_album-cost": {
+  "pc-chromium": {
+   "fail": "BrowserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /workspace/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headles"
+  },
+  "pc-webkit": {
+   "scrollW": 1280,
+   "clientW": 1280,
+   "imgs": 10,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BIH37+ELPRXU+3WUA+5YRHE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BIH37+ELPRXU+3WUA+61JSI",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXIE+FOEY9E+5XB6+HV7V6",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BIH37+ELPRXU+3WUA+5YRHE",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 8,
+   "ads": 4,
+   "tables": [
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    }
+   ],
+   "title": "結婚式アルバムの費用は、式場で20〜30万円。外注と自作でどこまで下がる？｜結婚式にかかるお金まとめ",
+   "h1": "結婚式アルバムの費用は、式場で20〜30万円。外注と自作でどこまで下がる？",
+   "h2": 10,
+   "faq": 8,
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www18.a8.net/0.gif?a8mat=4BGXIE+FOEY9E+5XB6+HV7V6",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www17.a8.net/0.gif?a8mat=4BIH37+ELPRXU+3WUA+5YRHE"
+   ],
+   "http_bad": []
+  },
+  "m390-webkit": {
+   "scrollW": 390,
+   "clientW": 390,
+   "imgs": 10,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BIH37+ELPRXU+3WUA+5YRHE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BIH37+ELPRXU+3WUA+61JSI",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXIE+FOEY9E+5XB6+HV7V6",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BIH37+ELPRXU+3WUA+5YRHE",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 8,
+   "ads": 4,
+   "tables": [
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    }
+   ],
+   "title": "結婚式アルバムの費用は、式場で20〜30万円。外注と自作でどこまで下がる？｜結婚式にかかるお金まとめ",
+   "h1": "結婚式アルバムの費用は、式場で20〜30万円。外注と自作でどこまで下がる？",
+   "h2": 10,
+   "faq": 8,
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BIH37+ELPRXU+3WUA+61JSI",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www18.a8.net/0.gif?a8mat=4BGXIE+FOEY9E+5XB6+HV7V6"
+   ],
+   "http_bad": []
+  },
+  "m360-webkit": {
+   "scrollW": 360,
+   "clientW": 360,
+   "imgs": 10,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BIH37+ELPRXU+3WUA+5YRHE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BIH37+ELPRXU+3WUA+61JSI",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXIE+FOEY9E+5XB6+HV7V6",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BIH37+ELPRXU+3WUA+5YRHE",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 8,
+   "ads": 4,
+   "tables": [
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    }
+   ],
+   "title": "結婚式アルバムの費用は、式場で20〜30万円。外注と自作でどこまで下がる？｜結婚式にかかるお金まとめ",
+   "h1": "結婚式アルバムの費用は、式場で20〜30万円。外注と自作でどこまで下がる？",
+   "h2": 10,
+   "faq": 8,
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www17.a8.net/0.gif?a8mat=4BIH37+ELPRXU+3WUA+5YRHE",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BIH37+ELPRXU+3WUA+61JSI"
+   ],
+   "http_bad": []
+  },
+  "m320-webkit": {
+   "scrollW": 320,
+   "clientW": 320,
+   "imgs": 10,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BIH37+ELPRXU+3WUA+5YRHE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BIH37+ELPRXU+3WUA+61JSI",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXIE+FOEY9E+5XB6+HV7V6",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BIH37+ELPRXU+3WUA+5YRHE",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 8,
+   "ads": 4,
+   "tables": [
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    }
+   ],
+   "title": "結婚式アルバムの費用は、式場で20〜30万円。外注と自作でどこまで下がる？｜結婚式にかかるお金まとめ",
+   "h1": "結婚式アルバムの費用は、式場で20〜30万円。外注と自作でどこまで下がる？",
+   "h2": 10,
+   "faq": 8,
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www17.a8.net/0.gif?a8mat=4BIH37+ELPRXU+3WUA+5YRHE",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BIH37+ELPRXU+3WUA+61JSI"
+   ],
+   "http_bad": []
+  }
+ },
+ "index": {
+  "pc-chromium": {
+   "fail": "BrowserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /workspace/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headles"
+  },
+  "pc-webkit": {
+   "scrollW": 1280,
+   "clientW": 1280,
+   "imgs": 41,
+   "broken": [],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": -1,
+   "ads": 0,
+   "tables": [],
+   "title": "結婚式にかかるお金まとめ｜結婚準備の、ちょうどいい選択。",
+   "h1": "式場見学は「どこから予約するか」で、\n得する額が変わる。",
+   "h2": 0,
+   "faq": 0,
+   "errors": [
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  },
+  "m390-webkit": {
+   "scrollW": 390,
+   "clientW": 390,
+   "imgs": 41,
+   "broken": [],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": -1,
+   "ads": 0,
+   "tables": [],
+   "title": "結婚式にかかるお金まとめ｜結婚準備の、ちょうどいい選択。",
+   "h1": "式場見学は「どこから予約するか」で、得する額が変わる。",
+   "h2": 0,
+   "faq": 0,
+   "scroll_shots": "failed Page.wait_for_timeout: Page crashed",
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available"
+   ],
+   "http_bad": []
+  },
+  "m360-webkit": {
+   "scrollW": 360,
+   "clientW": 360,
+   "imgs": 41,
+   "broken": [],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": -1,
+   "ads": 0,
+   "tables": [],
+   "title": "結婚式にかかるお金まとめ｜結婚準備の、ちょうどいい選択。",
+   "h1": "式場見学は「どこから予約するか」で、得する額が変わる。",
+   "h2": 0,
+   "faq": 0,
+   "scroll_shots": "failed Page.wait_for_timeout: Page crashed",
+   "errors": [
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  },
+  "m320-webkit": {
+   "scrollW": 320,
+   "clientW": 320,
+   "imgs": 41,
+   "broken": [],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": -1,
+   "ads": 0,
+   "tables": [],
+   "title": "結婚式にかかるお金まとめ｜結婚準備の、ちょうどいい選択。",
+   "h1": "式場見学は「どこから予約するか」で、得する額が変わる。",
+   "h2": 0,
+   "faq": 0,
+   "errors": [
+    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available"
+   ],
+   "http_bad": []
+  }
+ }
+}

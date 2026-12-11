@@ -1,0 +1,298 @@
+{
+ "articles_bridal-fair": {
+  "pc-chromium": {
+   "fail": "BrowserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /workspace/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headles"
+  },
+  "pc-webkit": {
+   "scrollW": 1280,
+   "clientW": 1280,
+   "wide": [],
+   "ads": 2,
+   "picks": [
+    {
+     "lead": "式場見学は、予約するサイトを通すと来館特典の対象になります。",
+     "links": [
+      "ハナユメ"
+     ]
+    },
+    {
+     "lead": "式場予約サイトから初めて見学を申し込むと、式場が設定する「ご祝儀」（3万〜20万円分の費用割引）を受けられる場合があります。条件は、WEB予約・初来館・3か月以内の成約などです。",
+     "links": [
+      "結婚式費用が最大20万円オフ"
+     ]
+    }
+   ],
+   "errors": [
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "Failed to load resource: TLS support is not available",
+    "Failed to load resource: TLS support is not available",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  },
+  "m390-webkit": {
+   "scrollW": 390,
+   "clientW": 390,
+   "wide": [],
+   "ads": 2,
+   "picks": [
+    {
+     "lead": "式場見学は、予約するサイトを通すと来館特典の対象になります。",
+     "links": [
+      "ハナユメ"
+     ]
+    },
+    {
+     "lead": "式場予約サイトから初めて見学を申し込むと、式場が設定する「ご祝儀」（3万〜20万円分の費用割引）を受けられる場合があります。条件は、WEB予約・初来館・3か月以内の成約などです。",
+     "links": [
+      "結婚式費用が最大20万円オフ"
+     ]
+    }
+   ],
+   "errors": [
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "Failed to load resource: TLS support is not available",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  }
+ },
+ "articles_wedding-cost": {
+  "pc-chromium": {
+   "fail": "BrowserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /workspace/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headles"
+  },
+  "pc-webkit": {
+   "scrollW": 1280,
+   "clientW": 1280,
+   "wide": [],
+   "ads": 2,
+   "picks": [
+    {
+     "lead": "見積もりは、複数の式場で同じ項目にそろえると比べられます。見学の予約をサイト経由にすると、来館特典の対象になります。",
+     "links": [
+      "ハナユメ"
+     ]
+    },
+    {
+     "lead": "見積もりの前に、式場が設定している割引（ご祝儀）の有無と額を確認しておくと、総額の見通しが立ちます。",
+     "links": [
+      "結婚式費用が最大20万円オフ"
+     ]
+    }
+   ],
+   "errors": [
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "Failed to load resource: TLS support is not available",
+    "Failed to load resource: TLS support is not available",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  },
+  "m390-webkit": {
+   "scrollW": 390,
+   "clientW": 390,
+   "wide": [],
+   "ads": 2,
+   "picks": [
+    {
+     "lead": "見積もりは、複数の式場で同じ項目にそろえると比べられます。見学の予約をサイト経由にすると、来館特典の対象になります。",
+     "links": [
+      "ハナユメ"
+     ]
+    },
+    {
+     "lead": "見積もりの前に、式場が設定している割引（ご祝儀）の有無と額を確認しておくと、総額の見通しが立ちます。",
+     "links": [
+      "結婚式費用が最大20万円オフ"
+     ]
+    }
+   ],
+   "errors": [
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "Failed to load resource: TLS support is not available",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  }
+ },
+ "articles_wedding-timeline": {
+  "pc-chromium": {
+   "fail": "BrowserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /workspace/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headles"
+  },
+  "pc-webkit": {
+   "scrollW": 1280,
+   "clientW": 1280,
+   "wide": [],
+   "ads": 2,
+   "picks": [
+    {
+     "lead": "最初に決める式場は、見学の予約経路で特典の額が変わります。",
+     "links": [
+      "ハナユメ"
+     ]
+    },
+    {
+     "lead": "式場探しを始めるタイミングで予約の窓口を決めておくと、初回特典の条件を落とさずに動けます。",
+     "links": [
+      "結婚式費用が最大20万円オフ"
+     ]
+    }
+   ],
+   "errors": [
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "Failed to load resource: TLS support is not available",
+    "Failed to load resource: TLS support is not available",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  },
+  "m390-webkit": {
+   "scrollW": 390,
+   "clientW": 390,
+   "wide": [],
+   "ads": 2,
+   "picks": [
+    {
+     "lead": "最初に決める式場は、見学の予約経路で特典の額が変わります。",
+     "links": [
+      "ハナユメ"
+     ]
+    },
+    {
+     "lead": "式場探しを始めるタイミングで予約の窓口を決めておくと、初回特典の条件を落とさずに動けます。",
+     "links": [
+      "結婚式費用が最大20万円オフ"
+     ]
+    }
+   ],
+   "errors": [
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "Failed to load resource: TLS support is not available",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  }
+ },
+ "articles_bridal-visit-decision": {
+  "pc-chromium": {
+   "fail": "BrowserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /workspace/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headles"
+  },
+  "pc-webkit": {
+   "scrollW": 1280,
+   "clientW": 1280,
+   "wide": [],
+   "ads": 2,
+   "picks": [
+    {
+     "lead": "即決せずに見学を重ねたい人も、予約の窓口をそろえておけば、初回特典の条件を保ったまま比較できます。",
+     "links": [
+      "結婚式費用が最大20万円オフ"
+     ]
+    },
+    {
+     "lead": "見学前に自分たちの費用を知っておくと、当日の見積もりが妥当かどうかを、その場で判断できます。即決しなくても最大限の割引が適用される仕組みは、公式サイトで確認できます。",
+     "links": [
+      "自分だけの費用やベストな式場がわかる【トキハナ】"
+     ]
+    }
+   ],
+   "errors": [
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "Failed to load resource: TLS support is not available",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  },
+  "m390-webkit": {
+   "scrollW": 390,
+   "clientW": 390,
+   "wide": [],
+   "ads": 2,
+   "picks": [
+    {
+     "lead": "即決せずに見学を重ねたい人も、予約の窓口をそろえておけば、初回特典の条件を保ったまま比較できます。",
+     "links": [
+      "結婚式費用が最大20万円オフ"
+     ]
+    },
+    {
+     "lead": "見学前に自分たちの費用を知っておくと、当日の見積もりが妥当かどうかを、その場で判断できます。即決しなくても最大限の割引が適用される仕組みは、公式サイトで確認できます。",
+     "links": [
+      "自分だけの費用やベストな式場がわかる【トキハナ】"
+     ]
+    }
+   ],
+   "errors": [
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "Failed to load resource: TLS support is not available",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  }
+ },
+ "articles_application-fee-refund": {
+  "pc-chromium": {
+   "fail": "BrowserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /workspace/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headles"
+  },
+  "pc-webkit": {
+   "scrollW": 1280,
+   "clientW": 1280,
+   "wide": [],
+   "ads": 2,
+   "picks": [
+    {
+     "lead": "見学の予約をサイト経由にすると、来館特典の対象になる会場もあります。複数の会場を同じ条件で比べるなら、予約の窓口をそろえておくと比較しやすくなります。",
+     "links": [
+      "ハナユメ"
+     ]
+    },
+    {
+     "lead": "申込金を払う前に、見学の予約経路を確認しておくと、特典の取りこぼしを防げます。",
+     "links": [
+      "結婚式費用が最大20万円オフ"
+     ]
+    }
+   ],
+   "errors": [
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "Failed to load resource: TLS support is not available",
+    "Failed to load resource: TLS support is not available",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  },
+  "m390-webkit": {
+   "scrollW": 390,
+   "clientW": 390,
+   "wide": [],
+   "ads": 2,
+   "picks": [
+    {
+     "lead": "見学の予約をサイト経由にすると、来館特典の対象になる会場もあります。複数の会場を同じ条件で比べるなら、予約の窓口をそろえておくと比較しやすくなります。",
+     "links": [
+      "ハナユメ"
+     ]
+    },
+    {
+     "lead": "申込金を払う前に、見学の予約経路を確認しておくと、特典の取りこぼしを防げます。",
+     "links": [
+      "結婚式費用が最大20万円オフ"
+     ]
+    }
+   ],
+   "errors": [
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "Failed to load resource: TLS support is not available",
+    "Failed to load resource: TLS support is not available",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  }
+ }
+}
