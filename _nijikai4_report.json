@@ -1,0 +1,1254 @@
+{
+ "articles_nijikai-sendai": {
+  "pc-chromium": {
+   "fail": "BrowserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /workspace/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-thro"
+  },
+  "pc-webkit": {
+   "scrollW": 1280,
+   "clientW": 1280,
+   "imgs": 6,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 5,
+   "ads": 2,
+   "tables": [
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    }
+   ],
+   "title": "仙台の結婚式二次会会場9選｜1人3,000円台から、保証金なしの会場も｜結婚式にかかるお金まとめ",
+   "h1": "仙台の結婚式二次会会場9選｜1人3,000円台から、保証金なしの会場も",
+   "h2": 8,
+   "faq": 5,
+   "reserveW": 760,
+   "btnW": 520,
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
+    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  },
+  "m390-webkit": {
+   "scrollW": 390,
+   "clientW": 390,
+   "imgs": 6,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 5,
+   "ads": 2,
+   "tables": [
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    }
+   ],
+   "title": "仙台の結婚式二次会会場9選｜1人3,000円台から、保証金なしの会場も｜結婚式にかかるお金まとめ",
+   "h1": "仙台の結婚式二次会会場9選｜1人3,000円台から、保証金なしの会場も",
+   "h2": 8,
+   "faq": 5,
+   "reserveW": 354,
+   "btnW": 320,
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE"
+   ],
+   "http_bad": []
+  },
+  "m360-webkit": {
+   "scrollW": 360,
+   "clientW": 360,
+   "imgs": 6,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 5,
+   "ads": 2,
+   "tables": [
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    }
+   ],
+   "title": "仙台の結婚式二次会会場9選｜1人3,000円台から、保証金なしの会場も｜結婚式にかかるお金まとめ",
+   "h1": "仙台の結婚式二次会会場9選｜1人3,000円台から、保証金なしの会場も",
+   "h2": 8,
+   "faq": 5,
+   "reserveW": 324,
+   "btnW": 290,
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE"
+   ],
+   "http_bad": []
+  },
+  "m320-webkit": {
+   "scrollW": 320,
+   "clientW": 320,
+   "imgs": 6,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 5,
+   "ads": 2,
+   "tables": [
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    }
+   ],
+   "title": "仙台の結婚式二次会会場9選｜1人3,000円台から、保証金なしの会場も｜結婚式にかかるお金まとめ",
+   "h1": "仙台の結婚式二次会会場9選｜1人3,000円台から、保証金なしの会場も",
+   "h2": 8,
+   "faq": 5,
+   "reserveW": 284,
+   "btnW": 250,
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6"
+   ],
+   "http_bad": []
+  }
+ },
+ "articles_nijikai-tokyo": {
+  "pc-chromium": {
+   "fail": "BrowserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /workspace/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-thro"
+  },
+  "pc-webkit": {
+   "scrollW": 1280,
+   "clientW": 1280,
+   "imgs": 6,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 5,
+   "ads": 2,
+   "tables": [
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    }
+   ],
+   "title": "東京の結婚式二次会会場10選｜新宿・渋谷・品川、1人3,000円から｜結婚式にかかるお金まとめ",
+   "h1": "東京の結婚式二次会会場10選｜新宿・渋谷・品川、1人3,000円から",
+   "h2": 7,
+   "faq": 5,
+   "reserveW": 760,
+   "btnW": 520,
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  },
+  "m390-webkit": {
+   "scrollW": 390,
+   "clientW": 390,
+   "imgs": 6,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 5,
+   "ads": 2,
+   "tables": [
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    }
+   ],
+   "title": "東京の結婚式二次会会場10選｜新宿・渋谷・品川、1人3,000円から｜結婚式にかかるお金まとめ",
+   "h1": "東京の結婚式二次会会場10選｜新宿・渋谷・品川、1人3,000円から",
+   "h2": 7,
+   "faq": 5,
+   "reserveW": 354,
+   "btnW": 320,
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  },
+  "m360-webkit": {
+   "scrollW": 360,
+   "clientW": 360,
+   "imgs": 6,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 5,
+   "ads": 2,
+   "tables": [
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    }
+   ],
+   "title": "東京の結婚式二次会会場10選｜新宿・渋谷・品川、1人3,000円から｜結婚式にかかるお金まとめ",
+   "h1": "東京の結婚式二次会会場10選｜新宿・渋谷・品川、1人3,000円から",
+   "h2": 7,
+   "faq": 5,
+   "reserveW": 324,
+   "btnW": 290,
+   "errors": [
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6"
+   ],
+   "http_bad": []
+  },
+  "m320-webkit": {
+   "scrollW": 320,
+   "clientW": 320,
+   "imgs": 6,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 5,
+   "ads": 2,
+   "tables": [
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    }
+   ],
+   "title": "東京の結婚式二次会会場10選｜新宿・渋谷・品川、1人3,000円から｜結婚式にかかるお金まとめ",
+   "h1": "東京の結婚式二次会会場10選｜新宿・渋谷・品川、1人3,000円から",
+   "h2": 7,
+   "faq": 5,
+   "reserveW": 284,
+   "btnW": 250,
+   "errors": [
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE"
+   ],
+   "http_bad": []
+  }
+ },
+ "articles_nijikai-sapporo": {
+  "pc-chromium": {
+   "fail": "BrowserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /workspace/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-thro"
+  },
+  "pc-webkit": {
+   "scrollW": 1280,
+   "clientW": 1280,
+   "imgs": 6,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 5,
+   "ads": 2,
+   "tables": [
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    }
+   ],
+   "title": "札幌の結婚式二次会会場9選｜すすきの・大通・札幌駅、1人2,200円から｜結婚式にかかるお金まとめ",
+   "h1": "札幌の結婚式二次会会場9選｜すすきの・大通・札幌駅、1人2,200円から",
+   "h2": 8,
+   "faq": 5,
+   "reserveW": 760,
+   "btnW": 520,
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE"
+   ],
+   "http_bad": []
+  },
+  "m390-webkit": {
+   "scrollW": 390,
+   "clientW": 390,
+   "imgs": 6,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 5,
+   "ads": 2,
+   "tables": [
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    }
+   ],
+   "title": "札幌の結婚式二次会会場9選｜すすきの・大通・札幌駅、1人2,200円から｜結婚式にかかるお金まとめ",
+   "h1": "札幌の結婚式二次会会場9選｜すすきの・大通・札幌駅、1人2,200円から",
+   "h2": 8,
+   "faq": 5,
+   "reserveW": 354,
+   "btnW": 320,
+   "errors": [
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE"
+   ],
+   "http_bad": []
+  },
+  "m360-webkit": {
+   "scrollW": 360,
+   "clientW": 360,
+   "imgs": 6,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 5,
+   "ads": 2,
+   "tables": [
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    }
+   ],
+   "title": "札幌の結婚式二次会会場9選｜すすきの・大通・札幌駅、1人2,200円から｜結婚式にかかるお金まとめ",
+   "h1": "札幌の結婚式二次会会場9選｜すすきの・大通・札幌駅、1人2,200円から",
+   "h2": 8,
+   "faq": 5,
+   "reserveW": 324,
+   "btnW": 290,
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE"
+   ],
+   "http_bad": []
+  },
+  "m320-webkit": {
+   "scrollW": 320,
+   "clientW": 320,
+   "imgs": 6,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 5,
+   "ads": 2,
+   "tables": [
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    }
+   ],
+   "title": "札幌の結婚式二次会会場9選｜すすきの・大通・札幌駅、1人2,200円から｜結婚式にかかるお金まとめ",
+   "h1": "札幌の結婚式二次会会場9選｜すすきの・大通・札幌駅、1人2,200円から",
+   "h2": 8,
+   "faq": 5,
+   "reserveW": 284,
+   "btnW": 250,
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  }
+ },
+ "articles_nijikai-yokohama": {
+  "pc-chromium": {
+   "fail": "BrowserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /workspace/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-thro"
+  },
+  "pc-webkit": {
+   "scrollW": 1280,
+   "clientW": 1280,
+   "imgs": 6,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 5,
+   "ads": 2,
+   "tables": [
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    }
+   ],
+   "title": "横浜の結婚式二次会、場所はこの5軒｜横浜駅・みなとみらい、1人3,800円から｜結婚式にかかるお金まとめ",
+   "h1": "横浜の結婚式二次会、場所はこの5軒｜横浜駅・みなとみらい、1人3,800円から",
+   "h2": 7,
+   "faq": 5,
+   "reserveW": 760,
+   "btnW": 520,
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  },
+  "m390-webkit": {
+   "scrollW": 390,
+   "clientW": 390,
+   "imgs": 6,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 5,
+   "ads": 2,
+   "tables": [
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    }
+   ],
+   "title": "横浜の結婚式二次会、場所はこの5軒｜横浜駅・みなとみらい、1人3,800円から｜結婚式にかかるお金まとめ",
+   "h1": "横浜の結婚式二次会、場所はこの5軒｜横浜駅・みなとみらい、1人3,800円から",
+   "h2": 7,
+   "faq": 5,
+   "reserveW": 354,
+   "btnW": 320,
+   "errors": [
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6"
+   ],
+   "http_bad": []
+  },
+  "m360-webkit": {
+   "scrollW": 360,
+   "clientW": 360,
+   "imgs": 6,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 5,
+   "ads": 2,
+   "tables": [
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    }
+   ],
+   "title": "横浜の結婚式二次会、場所はこの5軒｜横浜駅・みなとみらい、1人3,800円から｜結婚式にかかるお金まとめ",
+   "h1": "横浜の結婚式二次会、場所はこの5軒｜横浜駅・みなとみらい、1人3,800円から",
+   "h2": 7,
+   "faq": 5,
+   "reserveW": 324,
+   "btnW": 290,
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  },
+  "m320-webkit": {
+   "scrollW": 320,
+   "clientW": 320,
+   "imgs": 6,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 5,
+   "ads": 2,
+   "tables": [
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    }
+   ],
+   "title": "横浜の結婚式二次会、場所はこの5軒｜横浜駅・みなとみらい、1人3,800円から｜結婚式にかかるお金まとめ",
+   "h1": "横浜の結婚式二次会、場所はこの5軒｜横浜駅・みなとみらい、1人3,800円から",
+   "h2": 7,
+   "faq": 5,
+   "reserveW": 284,
+   "btnW": 250,
+   "errors": [
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6"
+   ],
+   "http_bad": []
+  }
+ }
+}
