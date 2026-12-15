@@ -9,8 +9,8 @@
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261215">
 <style>
   /* Instagram公式埋め込み：スマホ幅でのはみ出し対策 */
   .ig-embed{margin:20px auto 26px;max-width:540px;width:100%;min-width:0;overflow:hidden}
@@ -23,17 +23,17 @@
   .pick2__box{border:1px solid var(--line-2);border-radius:14px;padding:18px 20px;background:var(--paper-2)}
   .pick2__box--os{border-color:#e6d3b6;background:#fbf5ec}
   .pick2__box--ya{border-color:#cfe0cd;background:#f2f7f1}
-  .pick2__ttl{display:block;font-family:var(--serif-jp);font-size:13.5px;letter-spacing:.04em;color:var(--ink);margin-bottom:4px}
-  .pick2__sub{display:block;font-family:var(--serif-en);font-size:9.5px;letter-spacing:.24em;color:var(--gold);margin-bottom:10px}
+  .pick2__ttl{display:block;font-family:var(--sans);font-size:13.5px;letter-spacing:.04em;color:var(--ink);margin-bottom:4px}
+  .pick2__sub{display:block;font-family:var(--sans);font-size:9.5px;letter-spacing:.24em;color:var(--gold);margin-bottom:10px}
   .article-body .pick2 ol{margin:0;padding:0;counter-reset:p2}
   .article-body .pick2 ol li{position:relative;padding-left:20px;margin:0 0 7px;font-size:12.5px;line-height:1.8;color:var(--ink-2)}
   .article-body .pick2 ol li:last-child{margin-bottom:0}
-  .article-body .pick2 ol li::before{content:counter(p2);counter-increment:p2;font-family:var(--serif-en);font-size:11px;color:var(--gold);top:.15em}
+  .article-body .pick2 ol li::before{content:counter(p2);counter-increment:p2;font-family:var(--sans);font-size:11px;color:var(--gold);top:.15em}
   .article-body .pick2 a{border-bottom:1px solid var(--gold-2);color:var(--ink)}
 
   /* 予約CTA（2次会くん） */
   .reserve{max-width:760px;margin:0 auto clamp(38px,4.6vw,52px);padding:clamp(22px,3.2vw,32px);border:1px solid #e6d8c2;border-radius:16px;background:linear-gradient(180deg,#fdfaf4,#f8f2e8)}
-  .reserve__label{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 10px;font-family:var(--serif-en);font-size:10px;letter-spacing:.3em;color:var(--gold)}
+  .reserve__label{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 10px;font-family:var(--sans);font-size:10px;letter-spacing:.3em;color:var(--gold)}
   .reserve__label .pr{font-family:var(--sans);font-size:9.5px;letter-spacing:.16em;color:var(--muted)}
   .article-body .reserve h2{margin:0 0 10px;padding:0;border:0;text-align:center;font-size:clamp(17px,2.2vw,20px);line-height:1.85}
   .article-body .reserve h2::before{display:none}
@@ -57,10 +57,10 @@
   .vcard[hidden]{display:none}
   .vcard__top{display:flex;gap:14px;align-items:flex-start}
   .vrank{flex:0 0 auto;width:54px;height:54px;border-radius:50%;background:linear-gradient(160deg,#c9b18a,#a58a5d);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
-  .vrank b{font-family:var(--serif-en);font-weight:500;font-size:23px;letter-spacing:.02em}
+  .vrank b{font-family:var(--sans);font-weight:500;font-size:23px;letter-spacing:.02em}
   .vrank i{font-style:normal;font-size:8px;letter-spacing:.14em;margin-top:4px;opacity:.9}
   .vcard__area{display:block;font-size:10.5px;letter-spacing:.08em;color:var(--gold);line-height:1.7;margin-bottom:2px}
-  .article-body .vcard h3{margin:0;padding:0;border:0;font-family:var(--serif-jp);font-weight:400;font-size:16.5px;line-height:1.65;letter-spacing:.02em;color:var(--ink)}
+  .article-body .vcard h3{margin:0;padding:0;border:0;font-family:var(--sans);font-weight:400;font-size:16.5px;line-height:1.65;letter-spacing:.02em;color:var(--ink)}
   .article-body .vtags{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0 0;padding:0;list-style:none;counter-reset:none}
   .article-body .vtags li{display:inline-block;margin:0;padding:3px 10px;font-size:10.5px;line-height:1.6;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink-3)}
   .article-body .vtags li::before{display:none}
