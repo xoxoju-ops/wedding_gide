@@ -889,7 +889,7 @@ table{border-collapse:collapse;width:100%}
   }
   .steps--photo a{grid-template-columns:40px 1fr 14px}
   .steps--photo .steps__thumb{display:none}
-  .table-wrap td.mk{font-size:13px}
+  .table-wrap td.mk{font-size:13px;white-space:normal}
   .table-wrap td.mk::before{content:attr(data-label)}
 }
 
