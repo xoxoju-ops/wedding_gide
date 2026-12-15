@@ -25,6 +25,13 @@
   .reserve__pix{width:1px;height:1px;border:0;display:block;margin:0 auto}
   @media(max-width:600px){.reserve{padding:20px 16px;border-radius:14px}.article-body .reserve__btn{font-size:13px;padding:15px 14px}}
   @media(max-width:720px){.table-wrap td.mk strong{white-space:normal;overflow-wrap:anywhere}}
+  /* Instagram公式埋め込み：スマホ幅でのはみ出し対策 */
+  .ig-embed{margin:22px auto 30px;max-width:540px;width:100%;min-width:0;overflow:hidden}
+  .ig-embed .instagram-media,
+  .ig-embed iframe.instagram-media{min-width:0 !important;max-width:100% !important;margin:0 auto !important}
+  .ig-embed figcaption{font-size:11.5px;line-height:1.9;color:var(--muted);margin-top:8px}
+  .ig-embed figcaption a{color:var(--muted);border-bottom:1px solid var(--gold-2)}
+  @media(max-width:600px){.ig-embed{margin:18px auto 24px}.ig-embed figcaption{font-size:11px;line-height:1.85}}
 </style>
 <meta property="og:type" content="article">
 <meta property="og:title" content="横浜の結婚式二次会、場所はこの5軒｜横浜駅・みなとみらい、1人3,800円から">
@@ -377,6 +384,12 @@
       <p>
         横浜ベイクォーター5階のアジア・エスニック料理店。大型プロジェクター・音響設備完備で、ベイサイドの開放感ある空間です。最低保証料金は時期・曜日・時間帯で変わります。
       </p>
+      <figure class="ig-embed">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DeBrp5hmPk-/" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:3px;box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15);margin:0 auto;max-width:540px;min-width:0;padding:0;width:100%;">
+          <div style="padding:16px;text-align:center;font-size:13px;"><a href="https://www.instagram.com/p/DeBrp5hmPk-/" target="_blank" rel="noopener">Instagramでこの投稿を見る</a></div>
+        </blockquote>
+        <figcaption>CHUTNEY Asian Ethnic Kitchen（横浜ベイクォーター）の公式Instagram（<a href="https://www.instagram.com/chutney_asian_ethnic_kitchen/" target="_blank" rel="noopener">@chutney_asian_ethnic_kitchen</a>）より、店内の様子</figcaption>
+      </figure>
       <iframe src="https://maps.google.com/maps?q=CHUTNEY%20%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%82%AF%E3%82%A9%E3%83%BC%E3%82%BF%E3%83%BC%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A8%AA%E6%B5%9C%E5%B8%82%E7%A5%9E%E5%A5%88%E5%B7%9D%E5%8C%BA%E9%87%91%E6%B8%AF%E7%94%BA1-10%20%E6%A8%AA%E6%B5%9C%E3%83%99%E3%82%A4%E3%82%AF%E3%82%A9%E3%83%BC%E3%82%BF%E3%83%BC%205F&output=embed" width="100%" height="300" style="border:0" loading="lazy" title="CHUTNEY Asian Ethnic Kitchen（横浜ベイクォーター）の地図"></iframe>
 
       <h2 data-num="04" id="sec04">他の都市の二次会会場と、二次会の費用の考え方</h2>
@@ -520,6 +533,8 @@
     </div>
   </div>
 </footer>
+
+<script async src="https://www.instagram.com/embed.js"></script>
 
 </body>
 </html>

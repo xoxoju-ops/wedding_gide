@@ -25,6 +25,13 @@
   .reserve__pix{width:1px;height:1px;border:0;display:block;margin:0 auto}
   @media(max-width:600px){.reserve{padding:20px 16px;border-radius:14px}.article-body .reserve__btn{font-size:13px;padding:15px 14px}}
   @media(max-width:720px){.table-wrap td.mk strong{white-space:normal;overflow-wrap:anywhere}}
+  /* Instagram公式埋め込み：スマホ幅でのはみ出し対策 */
+  .ig-embed{margin:22px auto 30px;max-width:540px;width:100%;min-width:0;overflow:hidden}
+  .ig-embed .instagram-media,
+  .ig-embed iframe.instagram-media{min-width:0 !important;max-width:100% !important;margin:0 auto !important}
+  .ig-embed figcaption{font-size:11.5px;line-height:1.9;color:var(--muted);margin-top:8px}
+  .ig-embed figcaption a{color:var(--muted);border-bottom:1px solid var(--gold-2)}
+  @media(max-width:600px){.ig-embed{margin:18px auto 24px}.ig-embed figcaption{font-size:11px;line-height:1.85}}
 </style>
 <meta property="og:type" content="article">
 <meta property="og:title" content="東京の結婚式二次会会場10選｜新宿・渋谷・品川、1人3,000円から">
@@ -303,6 +310,12 @@
       <p>
         今回調べた東京10軒の中で最安の1人3,000円。貸切時はプロジェクター2面・マイク・音響・ビンゴ／ゲーム機・カラオケ・横断幕がすべて無料です。全席ソファのリゾート空間です。
       </p>
+      <figure class="ig-embed">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DOZ-GsiEjjP/" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:3px;box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15);margin:0 auto;max-width:540px;min-width:0;padding:0;width:100%;">
+          <div style="padding:16px;text-align:center;font-size:13px;"><a href="https://www.instagram.com/p/DOZ-GsiEjjP/" target="_blank" rel="noopener">Instagramでこの投稿を見る</a></div>
+        </blockquote>
+        <figcaption>渋谷ピカリエリゾート本店の公式Instagram（<a href="https://www.instagram.com/shibuya_pikarieresort_/" target="_blank" rel="noopener">@shibuya_pikarieresort_</a>）より、店内の様子</figcaption>
+      </figure>
       <iframe src="https://maps.google.com/maps?q=%E6%B8%8B%E8%B0%B7%E3%83%94%E3%82%AB%E3%83%AA%E3%82%A8%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%E6%9C%AC%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E9%81%93%E7%8E%84%E5%9D%822-9-10%20%E6%9D%BE%E6%9C%AC%E3%83%93%E3%83%AB7F&output=embed" width="100%" height="300" style="border:0" loading="lazy" title="渋谷ピカリエリゾート本店の地図"></iframe>
       <h4>2位 リゾート個室＆食べ放題 TOMBOY cafe 池袋店</h4>
       <div class="table-wrap">
@@ -626,6 +639,8 @@
     </div>
   </div>
 </footer>
+
+<script async src="https://www.instagram.com/embed.js"></script>
 
 </body>
 </html>

@@ -77,9 +77,9 @@
     "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
     "Failed to load resource: TLS support is not available",
     "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
-    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
-    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
-    "Failed to load resource: TLS support is not available"
+    "REQFAIL https://www.instagram.com/embed.js",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE"
    ],
    "http_bad": []
   },
@@ -154,10 +154,10 @@
    "reserveW": 354,
    "btnW": 320,
    "errors": [
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
     "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
     "Failed to load resource: TLS support is not available",
-    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
-    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+    "REQFAIL https://www.instagram.com/embed.js",
     "Failed to load resource: TLS support is not available",
     "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE"
    ],
@@ -237,7 +237,7 @@
     "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
     "Failed to load resource: TLS support is not available",
     "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
-    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+    "REQFAIL https://www.instagram.com/embed.js",
     "Failed to load resource: TLS support is not available",
     "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE"
    ],
@@ -316,10 +316,10 @@
    "errors": [
     "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
     "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
     "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
-    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
-    "Failed to load resource: TLS support is not available",
-    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6"
+    "REQFAIL https://www.instagram.com/embed.js",
+    "Failed to load resource: TLS support is not available"
    ],
    "http_bad": []
   }
@@ -403,12 +403,12 @@
    "reserveW": 760,
    "btnW": 520,
    "errors": [
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
     "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
     "Failed to load resource: TLS support is not available",
-    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
-    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
-    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
-    "Failed to load resource: TLS support is not available"
+    "REQFAIL https://www.instagram.com/embed.js",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6"
    ],
    "http_bad": []
   },
@@ -487,11 +487,11 @@
    "reserveW": 354,
    "btnW": 320,
    "errors": [
+    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
     "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
     "Failed to load resource: TLS support is not available",
-    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
     "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
-    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+    "REQFAIL https://www.instagram.com/embed.js",
     "Failed to load resource: TLS support is not available"
    ],
    "http_bad": []
@@ -571,12 +571,12 @@
    "reserveW": 324,
    "btnW": 290,
    "errors": [
-    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
     "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
     "Failed to load resource: TLS support is not available",
-    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
-    "Failed to load resource: TLS support is not available",
-    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6"
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www.instagram.com/embed.js",
+    "Failed to load resource: TLS support is not available"
    ],
    "http_bad": []
   },
@@ -655,12 +655,12 @@
    "reserveW": 284,
    "btnW": 250,
    "errors": [
-    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
     "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
     "Failed to load resource: TLS support is not available",
-    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
-    "Failed to load resource: TLS support is not available",
-    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE"
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
+    "REQFAIL https://www.instagram.com/embed.js",
+    "Failed to load resource: TLS support is not available"
    ],
    "http_bad": []
   }
@@ -740,12 +740,12 @@
    "reserveW": 760,
    "btnW": 520,
    "errors": [
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
     "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
     "Failed to load resource: TLS support is not available",
-    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
-    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+    "REQFAIL https://www.instagram.com/embed.js",
     "Failed to load resource: TLS support is not available",
-    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE"
+    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6"
    ],
    "http_bad": []
   },
@@ -820,12 +820,12 @@
    "reserveW": 354,
    "btnW": 320,
    "errors": [
-    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
     "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
     "Failed to load resource: TLS support is not available",
-    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www.instagram.com/embed.js",
     "Failed to load resource: TLS support is not available",
-    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE"
+    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6"
    ],
    "http_bad": []
   },
@@ -903,7 +903,7 @@
     "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
     "Failed to load resource: TLS support is not available",
     "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
-    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
+    "REQFAIL https://www.instagram.com/embed.js",
     "Failed to load resource: TLS support is not available",
     "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE"
    ],
@@ -982,10 +982,10 @@
    "errors": [
     "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
     "Failed to load resource: TLS support is not available",
-    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
     "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
-    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
-    "Failed to load resource: TLS support is not available"
+    "REQFAIL https://www.instagram.com/embed.js",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6"
    ],
    "http_bad": []
   }
@@ -1049,12 +1049,12 @@
    "reserveW": 760,
    "btnW": 520,
    "errors": [
+    "REQFAIL https://www.instagram.com/embed.js",
+    "Failed to load resource: TLS support is not available",
     "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
     "Failed to load resource: TLS support is not available",
     "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
-    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
-    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6",
-    "Failed to load resource: TLS support is not available"
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available"
    ],
    "http_bad": []
   },
@@ -1113,12 +1113,12 @@
    "reserveW": 354,
    "btnW": 320,
    "errors": [
+    "REQFAIL https://www.instagram.com/embed.js",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
     "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
     "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
-    "Failed to load resource: TLS support is not available",
-    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
-    "Failed to load resource: TLS support is not available",
-    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6"
+    "Failed to load resource: TLS support is not available"
    ],
    "http_bad": []
   },
@@ -1177,12 +1177,12 @@
    "reserveW": 324,
    "btnW": 290,
    "errors": [
+    "REQFAIL https://www.instagram.com/embed.js",
+    "Failed to load resource: TLS support is not available",
     "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
     "Failed to load resource: TLS support is not available",
-    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
     "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
-    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
-    "Failed to load resource: TLS support is not available"
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE"
    ],
    "http_bad": []
   },
@@ -1241,12 +1241,12 @@
    "reserveW": 284,
    "btnW": 250,
    "errors": [
-    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
     "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
     "Failed to load resource: TLS support is not available",
-    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
-    "Failed to load resource: TLS support is not available",
-    "REQFAIL https://www11.a8.net/0.gif?a8mat=4BGXII+6QWVLE+45X8+BX3J6"
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
+    "REQFAIL https://www.instagram.com/embed.js",
+    "Failed to load resource: TLS support is not available"
    ],
    "http_bad": []
   }
