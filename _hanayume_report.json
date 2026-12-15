@@ -1,0 +1,496 @@
+{
+ "articles_hanayume-tokuten": {
+  "pc-chromium": {
+   "fail": "BrowserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /workspace/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headles"
+  },
+  "pc-webkit": {
+   "scrollW": 1280,
+   "clientW": 1280,
+   "imgs": 8,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+EX10FM+4ENY+60H7M",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXIE+EWFKTU+4P5Q+C03K2",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 10,
+   "ads": 3,
+   "tables": [
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    }
+   ],
+   "title": "ハナユメの特典（電子マネー）はいつもらえる？もらえない人の条件と、確実に受け取る5つの手順｜結婚式にかかるお金まとめ",
+   "h1": "ハナユメの特典（電子マネー）は、いつもらえるのか。もらえない人の条件と、確実に受け取る5つの手順",
+   "h2": 9,
+   "faq": 10,
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  },
+  "m390-webkit": {
+   "scrollW": 390,
+   "clientW": 390,
+   "imgs": 8,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+EX10FM+4ENY+60H7M",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXIE+EWFKTU+4P5Q+C03K2",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 10,
+   "ads": 3,
+   "tables": [
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    }
+   ],
+   "title": "ハナユメの特典（電子マネー）はいつもらえる？もらえない人の条件と、確実に受け取る5つの手順｜結婚式にかかるお金まとめ",
+   "h1": "ハナユメの特典（電子マネー）は、いつもらえるのか。もらえない人の条件と、確実に受け取る5つの手順",
+   "h2": 9,
+   "faq": 10,
+   "errors": [
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www13.a8.net/0.gif?a8mat=4BGXIE+EX10FM+4ENY+60H7M"
+   ],
+   "http_bad": []
+  },
+  "m360-webkit": {
+   "scrollW": 360,
+   "clientW": 360,
+   "imgs": 8,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+EX10FM+4ENY+60H7M",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXIE+EWFKTU+4P5Q+C03K2",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 10,
+   "ads": 3,
+   "tables": [
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    }
+   ],
+   "title": "ハナユメの特典（電子マネー）はいつもらえる？もらえない人の条件と、確実に受け取る5つの手順｜結婚式にかかるお金まとめ",
+   "h1": "ハナユメの特典（電子マネー）は、いつもらえるのか。もらえない人の条件と、確実に受け取る5つの手順",
+   "h2": 9,
+   "faq": 10,
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www19.a8.net/0.gif?a8mat=4BGXIE+EWFKTU+4P5Q+C03K2"
+   ],
+   "http_bad": []
+  },
+  "m320-webkit": {
+   "scrollW": 320,
+   "clientW": 320,
+   "imgs": 8,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+EX10FM+4ENY+60H7M",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXIE+EWFKTU+4P5Q+C03K2",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 10,
+   "ads": 3,
+   "tables": [
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    }
+   ],
+   "title": "ハナユメの特典（電子マネー）はいつもらえる？もらえない人の条件と、確実に受け取る5つの手順｜結婚式にかかるお金まとめ",
+   "h1": "ハナユメの特典（電子マネー）は、いつもらえるのか。もらえない人の条件と、確実に受け取る5つの手順",
+   "h2": 9,
+   "faq": 10,
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www13.a8.net/0.gif?a8mat=4BGXIE+EX10FM+4ENY+60H7M"
+   ],
+   "http_bad": []
+  }
+ },
+ "articles_album-cost": {
+  "pc-chromium": {
+   "fail": "BrowserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /workspace/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headles"
+  },
+  "pc-webkit": {
+   "scrollW": 1280,
+   "clientW": 1280,
+   "imgs": 8,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXIE+FOEY9E+5XB6+HV7V6",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 8,
+   "ads": 2,
+   "tables": [
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    },
+    {
+     "sw": 920,
+     "cw": 920
+    }
+   ],
+   "title": "結婚式アルバムを手作りする費用は1冊3,000円台から。式場の20〜30万円と何が違う？｜結婚式にかかるお金まとめ",
+   "h1": "結婚式アルバムを手作りする費用は1冊3,000円台から。式場の20〜30万円と何が違う？",
+   "h2": 10,
+   "faq": 8,
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www18.a8.net/0.gif?a8mat=4BGXIE+FOEY9E+5XB6+HV7V6",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE"
+   ],
+   "http_bad": []
+  },
+  "m390-webkit": {
+   "scrollW": 390,
+   "clientW": 390,
+   "imgs": 8,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXIE+FOEY9E+5XB6+HV7V6",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 8,
+   "ads": 2,
+   "tables": [
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    },
+    {
+     "sw": 354,
+     "cw": 354
+    }
+   ],
+   "title": "結婚式アルバムを手作りする費用は1冊3,000円台から。式場の20〜30万円と何が違う？｜結婚式にかかるお金まとめ",
+   "h1": "結婚式アルバムを手作りする費用は1冊3,000円台から。式場の20〜30万円と何が違う？",
+   "h2": 10,
+   "faq": 8,
+   "errors": [
+    "Failed to preconnect to https://fonts.googleapis.com/. Error: TLS support is not available",
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www18.a8.net/0.gif?a8mat=4BGXIE+FOEY9E+5XB6+HV7V6",
+    "Failed to load resource: TLS support is not available"
+   ],
+   "http_bad": []
+  },
+  "m360-webkit": {
+   "scrollW": 360,
+   "clientW": 360,
+   "imgs": 8,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXIE+FOEY9E+5XB6+HV7V6",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 8,
+   "ads": 2,
+   "tables": [
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    },
+    {
+     "sw": 324,
+     "cw": 324
+    }
+   ],
+   "title": "結婚式アルバムを手作りする費用は1冊3,000円台から。式場の20〜30万円と何が違う？｜結婚式にかかるお金まとめ",
+   "h1": "結婚式アルバムを手作りする費用は1冊3,000円台から。式場の20〜30万円と何が違う？",
+   "h2": 10,
+   "faq": 8,
+   "errors": [
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://www18.a8.net/0.gif?a8mat=4BGXIE+FOEY9E+5XB6+HV7V6",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE"
+   ],
+   "http_bad": []
+  },
+  "m320-webkit": {
+   "scrollW": 320,
+   "clientW": 320,
+   "imgs": 8,
+   "broken": [
+    {
+     "src": "0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE",
+     "w": 0,
+     "ok": false
+    },
+    {
+     "src": "0.gif?a8mat=4BGXIE+FOEY9E+5XB6+HV7V6",
+     "w": 0,
+     "ok": false
+    }
+   ],
+   "wide": [],
+   "ld": [
+    "ok"
+   ],
+   "faqld": 8,
+   "ads": 2,
+   "tables": [
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    },
+    {
+     "sw": 284,
+     "cw": 284
+    }
+   ],
+   "title": "結婚式アルバムを手作りする費用は1冊3,000円台から。式場の20〜30万円と何が違う？｜結婚式にかかるお金まとめ",
+   "h1": "結婚式アルバムを手作りする費用は1冊3,000円台から。式場の20〜30万円と何が違う？",
+   "h2": 10,
+   "faq": 8,
+   "errors": [
+    "Failed to preconnect to https://fonts.gstatic.com/. Error: TLS support is not available",
+    "REQFAIL https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www18.a8.net/0.gif?a8mat=4BGXIE+FOEY9E+5XB6+HV7V6",
+    "Failed to load resource: TLS support is not available",
+    "REQFAIL https://www16.a8.net/0.gif?a8mat=4BGXIE+F75DPU+3DOK+6I1XE"
+   ],
+   "http_bad": []
+  }
+ }
+}
